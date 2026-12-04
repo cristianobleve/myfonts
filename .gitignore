@@ -1,0 +1,6 @@
+# Local Font Manager Web UI
+.explorer/
+start-explorer.bat
+start-silent.vbs
+status-explorer.bat
+stop-explorer.bat

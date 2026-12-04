@@ -1,0 +1,3457 @@
+{
+  "schema": 1,
+  "version": "1.2",
+  "source": "cristianobleve/myfonts",
+  "commit": "e9877ab025aadba8c64736dfb1d483b938982b08",
+  "base_url": "https://fonts.cristianobleve.com/",
+  "source_info": {
+    "id": "cristianobleve/myfonts",
+    "name": "Cristiano Bleve Fonts",
+    "homepage": "https://fonts.cristianobleve.com",
+    "curated": false,
+    "file_urls": [
+      "https://fonts.cristianobleve.com/{path}"
+    ]
+  },
+  "languages": [
+    {
+      "id": "en_Latn",
+      "name": "English",
+      "autonym": "English",
+      "script": "Latn",
+      "population": 0,
+      "historical": false
+    },
+    {
+      "id": "it_Latn",
+      "name": "Italian",
+      "autonym": "Italiano",
+      "script": "Latn",
+      "population": 0,
+      "historical": false
+    }
+  ],
+  "scripts": [
+    {
+      "id": "Latn",
+      "name": "Latin"
+    }
+  ],
+  "samples": {
+    "Latn": {
+      "text": "The quick brown fox jumps over the lazy dog",
+      "method": "exemplar",
+      "language": "en_Latn"
+    }
+  },
+  "families": [
+    {
+      "family": "Aeonik",
+      "source": "cristianobleve/myfonts",
+      "designer": "Mark Bloom and Joe Leadbeater",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Mark Bloom and Joe Leadbeater (c) 2018",
+      "files": [
+        {
+          "path": "aeonik/aeonik/Aeonik-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonik/Aeonik-Regular.ttf",
+          "size": 98228,
+          "sha256": "f45c572b15437ef107dd9e7268eb7ac44dba826b94239c47f479423ac4e9e156",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Aeonik-Regular"
+          ]
+        },
+        {
+          "path": "aeonik/aeonik/Aeonik-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonik/Aeonik-Bold.ttf",
+          "size": 100200,
+          "sha256": "a342cb699352a798583357f8dd9b39fb4f178c64548d285abb9c7934440857d4",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Aeonik-Bold"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Aeonik Extended Pro TRIAL",
+      "source": "cristianobleve/myfonts",
+      "designer": "Mark Bloom and Joe Leadbeater",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright 2025 CoType Foundry. All Rights Reserved.",
+      "files": [
+        {
+          "path": "aeonik/aeonikextended/AeonikExtendedProTRIAL-Thin.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikExtendedProTRIAL-Thin.ttf",
+          "size": 50992,
+          "sha256": "2dd1cc87bc981c46452bff856dec9d90aff5b1d1694e01fd47fbc1aec7915103",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikExtendedProTRIAL-Thin"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikExtendedProTRIAL-ThinItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikExtendedProTRIAL-ThinItalic.ttf",
+          "size": 52256,
+          "sha256": "e9969cb0e5c737bb0153237207dc4b7d3f9e094cde054343a439bae5c0d976a1",
+          "style": "italic",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikExtendedProTRIAL-ThinItalic"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikExtendedProTRIAL-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikExtendedProTRIAL-Light.ttf",
+          "size": 50916,
+          "sha256": "8e6547b66e90550019512a044caf2add69c8e87d258642a31e6076855a266556",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikExtendedProTRIAL-Light"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikExtendedProTRIAL-LightItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikExtendedProTRIAL-LightItalic.ttf",
+          "size": 51908,
+          "sha256": "07f361d8f6e06b9508b65855d365c2f176a039e48da616dbad3eeb4cf0d794d1",
+          "style": "italic",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikExtendedProTRIAL-LightItalic"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikExtendedProTRIAL-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikExtendedProTRIAL-Regular.ttf",
+          "size": 50484,
+          "sha256": "f201e64ceaa7512585dd8acd5aae225fc7e689ae6a49db9383273d44084dadf2",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikExtendedProTRIAL-Regular"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikExtendedProTRIAL-RegularItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikExtendedProTRIAL-RegularItalic.ttf",
+          "size": 51588,
+          "sha256": "332ac002242faee76a96337a5e31aaccc7e05cb9665dd61ffdb40cedcf434f12",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikExtendedProTRIAL-RegularItalic"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikExtendedProTRIAL-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikExtendedProTRIAL-Medium.ttf",
+          "size": 50748,
+          "sha256": "473b0c492b5c9db935c52a555d1e0195e09bdef4f9e6022ed832b41a5d85dd22",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikExtendedProTRIAL-Medium"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikExtendedProTRIAL-MediumItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikExtendedProTRIAL-MediumItalic.ttf",
+          "size": 51652,
+          "sha256": "9323fe5786cd389b9f7a193872a2b4fa5ea70f7300f0acb5bbfd73baa1f84ebd",
+          "style": "italic",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikExtendedProTRIAL-MediumItalic"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikExtendedProTRIAL-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikExtendedProTRIAL-SemiBold.ttf",
+          "size": 51076,
+          "sha256": "4bf453c1b4af40f0a42857f8d57f99ede3f9a59122c0137cb0f6cfa8627cbaab",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikExtendedProTRIAL-SemiBold"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikExtendedProTRIAL-SemiBoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikExtendedProTRIAL-SemiBoldItalic.ttf",
+          "size": 51932,
+          "sha256": "274899c990c23168f3160579f0e4c37b2824e95a9bd9a83f46cff22f64883aba",
+          "style": "italic",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikExtendedProTRIAL-SemiBoldItalic"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikExtendedProTRIAL-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikExtendedProTRIAL-Bold.ttf",
+          "size": 50992,
+          "sha256": "df3545da6c6d802b673298b233e6698d6ff2503491acdb179824f082c80ce07d",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikExtendedProTRIAL-Bold"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikExtendedProTRIAL-BoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikExtendedProTRIAL-BoldItalic.ttf",
+          "size": 51952,
+          "sha256": "3c33a2535a1fbd3d6d1cec48228468607554039ef65bddf20763db3b870fa7c5",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikExtendedProTRIAL-BoldItalic"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikExtendedProTRIAL-Black.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikExtendedProTRIAL-Black.ttf",
+          "size": 50840,
+          "sha256": "ed7db7535500bcd6d53c69a80261612c4c4508f92705ee3c0e280465fa1d3974",
+          "style": "normal",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikExtendedProTRIAL-Black"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikExtendedProTRIAL-BlackItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikExtendedProTRIAL-BlackItalic.ttf",
+          "size": 52048,
+          "sha256": "a6d17eda674d475a6f4b75dc08f92b92ee7157cf971b974a5c7c01b1f41bf256",
+          "style": "italic",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikExtendedProTRIAL-BlackItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Aeonik Extended Pro TRIAL Air",
+      "source": "cristianobleve/myfonts",
+      "designer": "Mark Bloom and Joe Leadbeater",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright 2025 CoType Foundry. All Rights Reserved.",
+      "files": [
+        {
+          "path": "aeonik/aeonikextended/AeonikExtendedProTRIAL-Air.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikExtendedProTRIAL-Air.ttf",
+          "size": 50824,
+          "sha256": "c45ff1b9ecf0ae40c4740571652e8c32bef57aaf17bef2b9766bd6f558b3c4d5",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikExtendedProTRIAL-Air"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikExtendedProTRIAL-AirItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikExtendedProTRIAL-AirItalic.ttf",
+          "size": 52260,
+          "sha256": "bcef3654afc21948c1777ccc613e8ef376d2048a149e5c5068ab2bac29e02040",
+          "style": "italic",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikExtendedProTRIAL-AirItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Aeonik Fono Pro TRIAL",
+      "source": "cristianobleve/myfonts",
+      "designer": "Mark Bloom and Joe Leadbeater",
+      "categories": [
+        "MONOSPACE"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright 2025 CoType Foundry. All Rights Reserved.",
+      "files": [
+        {
+          "path": "aeonik/aeonikextended/AeonikFonoProTRIAL-Thin.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikFonoProTRIAL-Thin.ttf",
+          "size": 48776,
+          "sha256": "80229435a2efadd00740ecec7eab8dfa54f251402e381bd2a944dbcd9a8da5a4",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikFonoProTRIAL-Thin"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikFonoProTRIAL-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikFonoProTRIAL-Light.ttf",
+          "size": 48356,
+          "sha256": "1a4b01e474ed13ba843eb2888a3fd9f92f4fef27a8c07c2e7b2087e8b0933292",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikFonoProTRIAL-Light"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikFonoProTRIAL-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikFonoProTRIAL-Regular.ttf",
+          "size": 48108,
+          "sha256": "dd098f3b9cbbea99e300453b4185079d348a8c7de32c378f9a50b3af375c1cf1",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikFonoProTRIAL-Regular"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikFonoProTRIAL-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikFonoProTRIAL-Medium.ttf",
+          "size": 48128,
+          "sha256": "3abb5c9aaccf37189851d6c19a7b2e2afa46248960594fa90ab6686d3b551f8d",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikFonoProTRIAL-Medium"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikFonoProTRIAL-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikFonoProTRIAL-SemiBold.ttf",
+          "size": 48232,
+          "sha256": "e19df4e79e2d485ce18c2cc7ac0a8abb769e50b4edebdf4b9781e594243d861f",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikFonoProTRIAL-SemiBold"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikFonoProTRIAL-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikFonoProTRIAL-Bold.ttf",
+          "size": 48264,
+          "sha256": "1a92904fe3f92092ce1eabf918d9d770233b88825030d24b79a1f6f4b468b38e",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikFonoProTRIAL-Bold"
+          ]
+        },
+        {
+          "path": "aeonik/aeonikextended/AeonikFonoProTRIAL-Black.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikFonoProTRIAL-Black.ttf",
+          "size": 48132,
+          "sha256": "20ab3cfcb8542a73880887cbb151d0a529259417bcc4dd54ae0a3cae216e87a5",
+          "style": "normal",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikFonoProTRIAL-Black"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Aeonik Fono Pro TRIAL Air",
+      "source": "cristianobleve/myfonts",
+      "designer": "Mark Bloom and Joe Leadbeater",
+      "categories": [
+        "MONOSPACE"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright 2025 CoType Foundry. All Rights Reserved.",
+      "files": [
+        {
+          "path": "aeonik/aeonikextended/AeonikFonoProTRIAL-Air.ttf",
+          "url": "https://fonts.cristianobleve.com/aeonik/aeonikextended/AeonikFonoProTRIAL-Air.ttf",
+          "size": 48804,
+          "sha256": "a8e8ba432f3587ae8eeec1dfd423be4aa04fda4d2445e1000b412b962666fd9a",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "AeonikFonoProTRIAL-Air"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Figtree",
+      "source": "cristianobleve/myfonts",
+      "designer": "Erik Kennedy",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)",
+      "files": [
+        {
+          "path": "figtree/Figtree-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/figtree/Figtree-Light.ttf",
+          "size": 46412,
+          "sha256": "a4febcfaaf6036cd17fee4ab96b499aa69839195e61c443ce18810710a66481d",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Figtree-Light"
+          ]
+        },
+        {
+          "path": "figtree/Figtree-Light_1.ttf",
+          "url": "https://fonts.cristianobleve.com/figtree/Figtree-Light_1.ttf",
+          "size": 44428,
+          "sha256": "6f85c3cbe4618aa090ddd15c04309184f19d4531bbd8d53f4df3d46dec14342d",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Figtree-Light"
+          ]
+        },
+        {
+          "path": "figtree/Figtree-LightItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/figtree/Figtree-LightItalic.ttf",
+          "size": 46776,
+          "sha256": "cd59e1b74f6c06739af92ea14475e7551ebf9ff58ab192da2faf64f3fddd1a93",
+          "style": "italic",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Figtree-LightItalic"
+          ]
+        },
+        {
+          "path": "figtree/Figtree-LightItalic_1.ttf",
+          "url": "https://fonts.cristianobleve.com/figtree/Figtree-LightItalic_1.ttf",
+          "size": 44444,
+          "sha256": "06241489ef4c62e2cde380a6acf2d1cf3e860a9ea0aa7932d7eb2b34cd714c78",
+          "style": "italic",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Figtree-LightItalic"
+          ]
+        },
+        {
+          "path": "figtree/Figtree-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/figtree/Figtree-Regular.ttf",
+          "size": 44392,
+          "sha256": "4148f6b07c673f55b37875037edca40c2a59cfb1db1495ef3fa269290d282aa0",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Figtree-Regular"
+          ]
+        },
+        {
+          "path": "figtree/Figtree-Italic.ttf",
+          "url": "https://fonts.cristianobleve.com/figtree/Figtree-Italic.ttf",
+          "size": 44344,
+          "sha256": "a2a60fbed3591733f990b6dfeafcbc75b8595f4bd483810c6d6250c1ba20f55c",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Figtree-Italic"
+          ]
+        },
+        {
+          "path": "figtree/Figtree-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/figtree/Figtree-Medium.ttf",
+          "size": 44472,
+          "sha256": "671f9b415874af1b177a7492dda190c3db088b697992144c1136520c541b5e95",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Figtree-Medium"
+          ]
+        },
+        {
+          "path": "figtree/Figtree-MediumItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/figtree/Figtree-MediumItalic.ttf",
+          "size": 44544,
+          "sha256": "626506b0b98f86300f1b246221128c1ed8a339aecde4dfb94f82b7d99b97c9cf",
+          "style": "italic",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Figtree-MediumItalic"
+          ]
+        },
+        {
+          "path": "figtree/Figtree-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/figtree/Figtree-SemiBold.ttf",
+          "size": 44708,
+          "sha256": "8ab2092cc90e76310d50f2008769fdd711becbe13cd729c578078b80504a1e74",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Figtree-SemiBold"
+          ]
+        },
+        {
+          "path": "figtree/Figtree-SemiBoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/figtree/Figtree-SemiBoldItalic.ttf",
+          "size": 44860,
+          "sha256": "70ab90946eeeedb869345a02634134e6c0ef012272faa34bac227b92efc5c2c6",
+          "style": "italic",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Figtree-SemiBoldItalic"
+          ]
+        },
+        {
+          "path": "figtree/Figtree-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/figtree/Figtree-Bold.ttf",
+          "size": 44544,
+          "sha256": "feddd87deb51b8cbea3dc9c6141e5eec3edea112bbcff010915070978a3afb53",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Figtree-Bold"
+          ]
+        },
+        {
+          "path": "figtree/Figtree-ExtraBold.ttf",
+          "url": "https://fonts.cristianobleve.com/figtree/Figtree-ExtraBold.ttf",
+          "size": 44732,
+          "sha256": "fda6f5d947e69f12cb6eadb62a4fbf4830e79b292dad61785b181e771faf22b1",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Figtree-ExtraBold"
+          ]
+        },
+        {
+          "path": "figtree/Figtree-BoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/figtree/Figtree-BoldItalic.ttf",
+          "size": 44684,
+          "sha256": "14816bce5e44ad75cb9daae4fbb66b6687a1e7428852de715170c2d51735dec8",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Figtree-BoldItalic"
+          ]
+        },
+        {
+          "path": "figtree/Figtree-ExtraBoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/figtree/Figtree-ExtraBoldItalic.ttf",
+          "size": 44860,
+          "sha256": "d33ad30cb1acaa51a1c419d2cbec1d024f6bfa410761356cb27c3325217bfa61",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Figtree-ExtraBoldItalic"
+          ]
+        },
+        {
+          "path": "figtree/Figtree-Black.ttf",
+          "url": "https://fonts.cristianobleve.com/figtree/Figtree-Black.ttf",
+          "size": 44668,
+          "sha256": "90ebf16d62f4a82b168bb93817e9a0390e1bfc958f1f3ac853d64ce9aacbff5e",
+          "style": "normal",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Figtree-Black"
+          ]
+        },
+        {
+          "path": "figtree/Figtree-BlackItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/figtree/Figtree-BlackItalic.ttf",
+          "size": 44736,
+          "sha256": "5f0bc390c85a4f25fd5163c6991bc2d980fd5e54a277996317c890ecccc2b6a3",
+          "style": "italic",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Figtree-BlackItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Geist",
+      "source": "cristianobleve/myfonts",
+      "designer": "Basement.studio, Andrés Briganti, Mateo Zaragoza",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "geist/OFL.txt",
+        "size": 4383,
+        "sha256": "c683bfbcc7e087f5d37a54ef628f10387c451a83ddc459b151403a164ac46c90"
+      },
+      "sample_script": "Latn",
+      "copyright": "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font)",
+      "files": [
+        {
+          "path": "geist/Geist-Thin.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-Thin.ttf",
+          "size": 124388,
+          "sha256": "5666113499d081f60823544b8566f9d90edf849c378680e3ed90331dded0d8d9",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-Thin"
+          ]
+        },
+        {
+          "path": "geist/Geist-ThinItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-ThinItalic.ttf",
+          "size": 126820,
+          "sha256": "1d76e7abd853e96f12d62a2b8973c3d4aea19e87324bdde125ed06ce1de547f0",
+          "style": "italic",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-ThinItalic"
+          ]
+        },
+        {
+          "path": "geist/Geist-ExtraLight.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-ExtraLight.ttf",
+          "size": 125360,
+          "sha256": "86e0ebcfddf441b7125cc517621b18243d3c1cb6c7b21486fb69f9c3c5de8e43",
+          "style": "normal",
+          "weight": 200,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-ExtraLight"
+          ]
+        },
+        {
+          "path": "geist/Geist-ExtraLightItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-ExtraLightItalic.ttf",
+          "size": 127708,
+          "sha256": "d5e3f6f9dad72b6ba71379a7d48c706defabfe213b59d781391a692695d7cfb6",
+          "style": "italic",
+          "weight": 200,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-ExtraLightItalic"
+          ]
+        },
+        {
+          "path": "geist/Geist-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-Light.ttf",
+          "size": 125444,
+          "sha256": "b799596432af964f66e6e583c78a208a3ffb97b5e43ac00af950b4807e895cf3",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-Light"
+          ]
+        },
+        {
+          "path": "geist/Geist-LightItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-LightItalic.ttf",
+          "size": 127492,
+          "sha256": "b1fadc4dcf98cfc3be65262bd4409b633da0af010465346c075b5e921914e784",
+          "style": "italic",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-LightItalic"
+          ]
+        },
+        {
+          "path": "geist/Geist-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-Regular.ttf",
+          "size": 126048,
+          "sha256": "5c8968eafb98a4c4f47033daf29e38e284a6f2a82eb017d171ab040fe7c4b615",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-Regular"
+          ]
+        },
+        {
+          "path": "geist/Geist-Italic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-Italic.ttf",
+          "size": 128284,
+          "sha256": "d4b95dddb27051775acefc49a6c25122d748400316b651e3cb85f0afd121a1f8",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-Italic"
+          ]
+        },
+        {
+          "path": "geist/Geist-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-Medium.ttf",
+          "size": 127660,
+          "sha256": "0090e004725f6f64b841715b4167920580f883fcf9b67fc6d744089103fec101",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-Medium"
+          ]
+        },
+        {
+          "path": "geist/Geist-MediumItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-MediumItalic.ttf",
+          "size": 129904,
+          "sha256": "05eb42694fe891d2b9265c66bd4e9d5cfa052c50076310921f116e675580e799",
+          "style": "italic",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-MediumItalic"
+          ]
+        },
+        {
+          "path": "geist/Geist-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-SemiBold.ttf",
+          "size": 127872,
+          "sha256": "612ec98df33935354f39e81e54101656961ab6e5549f64b63eb57868ba7bab8d",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-SemiBold"
+          ]
+        },
+        {
+          "path": "geist/Geist-SemiBoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-SemiBoldItalic.ttf",
+          "size": 130840,
+          "sha256": "8dbf944c1cbb8c9b9074faccac2d34869bc839d03c9446e5148eaf547ebf45fa",
+          "style": "italic",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-SemiBoldItalic"
+          ]
+        },
+        {
+          "path": "geist/Geist-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-Bold.ttf",
+          "size": 128824,
+          "sha256": "e866b423b755233cae8bce6a37519f6fe630be9772fa08fc3114bff15bc8580f",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-Bold"
+          ]
+        },
+        {
+          "path": "geist/Geist-BoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-BoldItalic.ttf",
+          "size": 130600,
+          "sha256": "d0420f50612a7e8c2b697834555fbd5f92abc6f20b9ba6d96c0ffd5ab23b1a90",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-BoldItalic"
+          ]
+        },
+        {
+          "path": "geist/Geist-ExtraBold.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-ExtraBold.ttf",
+          "size": 129664,
+          "sha256": "08a7494e1c1aa14e60787f07b5057ac47ac10d26dea361dced3770d582efd43e",
+          "style": "normal",
+          "weight": 800,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-ExtraBold"
+          ]
+        },
+        {
+          "path": "geist/Geist-ExtraBoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-ExtraBoldItalic.ttf",
+          "size": 131520,
+          "sha256": "9210379afccdab53b018efd60da11713b0c22966f7e195d1913e7b9f2eb78932",
+          "style": "italic",
+          "weight": 800,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-ExtraBoldItalic"
+          ]
+        },
+        {
+          "path": "geist/Geist-Black.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-Black.ttf",
+          "size": 130508,
+          "sha256": "98aaed4646179cb6eea9b37744fd6b2cff833b8090f93c0292ee644edb96f5a5",
+          "style": "normal",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-Black"
+          ]
+        },
+        {
+          "path": "geist/Geist-BlackItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-BlackItalic.ttf",
+          "size": 131748,
+          "sha256": "49fc12bef3036ba0d3b26596d0571efbeaec9cbb799ce744e3b2e84a3ff07f8e",
+          "style": "italic",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Geist-BlackItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Geist Mono",
+      "source": "cristianobleve/myfonts",
+      "designer": "Basement.studio, Andrés Briganti, Mateo Zaragoza",
+      "categories": [
+        "MONOSPACE"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "geist/OFL.txt",
+        "size": 4383,
+        "sha256": "c683bfbcc7e087f5d37a54ef628f10387c451a83ddc459b151403a164ac46c90"
+      },
+      "sample_script": "Latn",
+      "copyright": "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)",
+      "files": [
+        {
+          "path": "geist/GeistMono-Thin.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-Thin.ttf",
+          "size": 146800,
+          "sha256": "fcaae6eb6c7dda9f40bd2183b5d7f62300868e5229300f166a42d79094a7f7ab",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-Thin"
+          ]
+        },
+        {
+          "path": "geist/GeistMono-ThinItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-ThinItalic.ttf",
+          "size": 150940,
+          "sha256": "0eff6cf7a890da9ca41b302c5bccbe6fb103d4154ccdce6d7495dd64a876145a",
+          "style": "italic",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-ThinItalic"
+          ]
+        },
+        {
+          "path": "geist/GeistMono-ExtraLight.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-ExtraLight.ttf",
+          "size": 147840,
+          "sha256": "c379ab3356919f461ab9e79b543195d1ef81fceff2d99014ef8805038269f158",
+          "style": "normal",
+          "weight": 200,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-ExtraLight"
+          ]
+        },
+        {
+          "path": "geist/GeistMono-ExtraLightItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-ExtraLightItalic.ttf",
+          "size": 152764,
+          "sha256": "c464322540f22eab508bb9c61cec0c146826d7c62e7cffb85de825a0368fad27",
+          "style": "italic",
+          "weight": 200,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-ExtraLightItalic"
+          ]
+        },
+        {
+          "path": "geist/GeistMono-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-Light.ttf",
+          "size": 147756,
+          "sha256": "6b46aec3f2b91bf224ba7922029bde4d5d453c0217b53b2e65019582549c3023",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-Light"
+          ]
+        },
+        {
+          "path": "geist/GeistMono-LightItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-LightItalic.ttf",
+          "size": 152404,
+          "sha256": "dcf3ba929d6e18a33498b97e583227bdf82ee091121f399f9f888bce501f0f5c",
+          "style": "italic",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-LightItalic"
+          ]
+        },
+        {
+          "path": "geist/GeistMono-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-Regular.ttf",
+          "size": 148516,
+          "sha256": "42d8ad2e610238e64e8abfcde3037c63f7850a73928742b7ab7229d897bcb155",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-Regular"
+          ]
+        },
+        {
+          "path": "geist/GeistMono-Italic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-Italic.ttf",
+          "size": 154508,
+          "sha256": "27b5e991397af74bbb90c3137869967bed796b3792e269f1c294ef53bfbf8a33",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-Italic"
+          ]
+        },
+        {
+          "path": "geist/GeistMono-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-Medium.ttf",
+          "size": 149328,
+          "sha256": "90b15711dc3779b2e64e8aff5228154dd019a90bce4947549c4a8a8a43f2ac25",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-Medium"
+          ]
+        },
+        {
+          "path": "geist/GeistMono-MediumItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-MediumItalic.ttf",
+          "size": 155824,
+          "sha256": "432b920fce692d76c8f4315f46bbe2e726436ec959c279727cd4ff7d979cdeed",
+          "style": "italic",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-MediumItalic"
+          ]
+        },
+        {
+          "path": "geist/GeistMono-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-SemiBold.ttf",
+          "size": 149700,
+          "sha256": "8b6e127117b03046495b40d4227de66bf5f81f7fe2f4546ee578e89738052314",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-SemiBold"
+          ]
+        },
+        {
+          "path": "geist/GeistMono-SemiBoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-SemiBoldItalic.ttf",
+          "size": 156584,
+          "sha256": "4fde4f470bd18aa6846a1fce20b1413f99abc7991c145e86118c2350bc8c10d7",
+          "style": "italic",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-SemiBoldItalic"
+          ]
+        },
+        {
+          "path": "geist/GeistMono-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-Bold.ttf",
+          "size": 150492,
+          "sha256": "ea1cabb4d152088721b5e0b1865bb43c75c1b2d468384a551e0958e53d4fa370",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-Bold"
+          ]
+        },
+        {
+          "path": "geist/GeistMono-BoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-BoldItalic.ttf",
+          "size": 157016,
+          "sha256": "c063203f13080b71aa5416ec5f5a0e30bc0a0d9a8a33335479c676f5809b6d5d",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-BoldItalic"
+          ]
+        },
+        {
+          "path": "geist/GeistMono-ExtraBold.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-ExtraBold.ttf",
+          "size": 151936,
+          "sha256": "02c184a1a55f425a9ce2bf398ba1b005ed6aae87a5115458b1367ef23f80b527",
+          "style": "normal",
+          "weight": 800,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-ExtraBold"
+          ]
+        },
+        {
+          "path": "geist/GeistMono-ExtraBoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-ExtraBoldItalic.ttf",
+          "size": 158756,
+          "sha256": "75b9b26482aace82dab61a4cec4072ce58f4d238e9be1a7e035bc481693e98d8",
+          "style": "italic",
+          "weight": 800,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-ExtraBoldItalic"
+          ]
+        },
+        {
+          "path": "geist/GeistMono-Black.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-Black.ttf",
+          "size": 152932,
+          "sha256": "3ba58811e8889fcfb6d1e05c74c7c7c18ca95802b7a085902428edc6bb9fdcdc",
+          "style": "normal",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-Black"
+          ]
+        },
+        {
+          "path": "geist/GeistMono-BlackItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-BlackItalic.ttf",
+          "size": 159428,
+          "sha256": "2ecbcced605ef9e9138b37cf882caa3a2e722a3fcfa8761eb9bacf3145f032f1",
+          "style": "italic",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistMono-BlackItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Geist Mono Variable",
+      "source": "cristianobleve/myfonts",
+      "designer": "Basement.studio, Andrés Briganti, Mateo Zaragoza",
+      "categories": [
+        "MONOSPACE"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "geist/OFL.txt",
+        "size": 4383,
+        "sha256": "c683bfbcc7e087f5d37a54ef628f10387c451a83ddc459b151403a164ac46c90"
+      },
+      "sample_script": "Latn",
+      "copyright": "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)",
+      "files": [
+        {
+          "path": "geist/GeistMono[wght].ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono%5Bwght%5D.ttf",
+          "size": 171200,
+          "sha256": "0e1af3f507a1c8dfbb03d13ffad585834cd45ed7ccb78c756c7ce7873d180d30",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900
+            }
+          ],
+          "postscript": [
+            "GeistMono-Regular",
+            "GeistMono-Thin",
+            "GeistMono-ExtraLight",
+            "GeistMono-Light",
+            "GeistMono-Medium",
+            "GeistMono-SemiBold",
+            "GeistMono-Bold",
+            "GeistMono-ExtraBold",
+            "GeistMono-Black"
+          ],
+          "instances": [
+            {
+              "name": "Thin",
+              "coordinates": {
+                "wght": 100
+              }
+            },
+            {
+              "name": "ExtraLight",
+              "coordinates": {
+                "wght": 200
+              }
+            },
+            {
+              "name": "Light",
+              "coordinates": {
+                "wght": 300
+              }
+            },
+            {
+              "name": "Regular",
+              "coordinates": {
+                "wght": 400
+              }
+            },
+            {
+              "name": "Medium",
+              "coordinates": {
+                "wght": 500
+              }
+            },
+            {
+              "name": "SemiBold",
+              "coordinates": {
+                "wght": 600
+              }
+            },
+            {
+              "name": "Bold",
+              "coordinates": {
+                "wght": 700
+              }
+            },
+            {
+              "name": "ExtraBold",
+              "coordinates": {
+                "wght": 800
+              }
+            },
+            {
+              "name": "Black",
+              "coordinates": {
+                "wght": 900
+              }
+            }
+          ]
+        },
+        {
+          "path": "geist/GeistMono-Italic[wght].ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistMono-Italic%5Bwght%5D.ttf",
+          "size": 181908,
+          "sha256": "e5800990ff5069667f4ff0a5dc582b260597e0adc022a887d9d103fc4cdd2cf2",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900
+            }
+          ],
+          "postscript": [
+            "GeistMono-Italic",
+            "GeistMono-ThinItalic",
+            "GeistMono-ExtraLightItalic",
+            "GeistMono-LightItalic",
+            "GeistMono-MediumItalic",
+            "GeistMono-SemiBoldItalic",
+            "GeistMono-BoldItalic",
+            "GeistMono-ExtraBoldItalic",
+            "GeistMono-BlackItalic"
+          ],
+          "instances": [
+            {
+              "name": "Thin Italic",
+              "coordinates": {
+                "wght": 100
+              }
+            },
+            {
+              "name": "ExtraLight Italic",
+              "coordinates": {
+                "wght": 200
+              }
+            },
+            {
+              "name": "Light Italic",
+              "coordinates": {
+                "wght": 300
+              }
+            },
+            {
+              "name": "Italic",
+              "coordinates": {
+                "wght": 400
+              }
+            },
+            {
+              "name": "Medium Italic",
+              "coordinates": {
+                "wght": 500
+              }
+            },
+            {
+              "name": "SemiBold Italic",
+              "coordinates": {
+                "wght": 600
+              }
+            },
+            {
+              "name": "Bold Italic",
+              "coordinates": {
+                "wght": 700
+              }
+            },
+            {
+              "name": "ExtraBold Italic",
+              "coordinates": {
+                "wght": 800
+              }
+            },
+            {
+              "name": "Black Italic",
+              "coordinates": {
+                "wght": 900
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Geist Pixel",
+      "source": "cristianobleve/myfonts",
+      "designer": "Andrés Briganti",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "geist/OFL.txt",
+        "size": 4383,
+        "sha256": "c683bfbcc7e087f5d37a54ef628f10387c451a83ddc459b151403a164ac46c90"
+      },
+      "sample_script": "Latn",
+      "copyright": "Copyright 2026 The Geist Pixel Project Authors (https://github.com/vercel/geistpixel-font.git)",
+      "files": [
+        {
+          "path": "geist/GeistPixel-Circle.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistPixel-Circle.ttf",
+          "size": 320304,
+          "sha256": "9cd6bed2ba14b5a2ff6a04a2fdfafa3fbed201fc858910ef9e78a004206ad6a0",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistPixel-Circle"
+          ]
+        },
+        {
+          "path": "geist/GeistPixel-Grid.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistPixel-Grid.ttf",
+          "size": 196564,
+          "sha256": "49e93728ed05157fdeb5258fdee58aa955c44ebede8c59c96dda04e78ce0d90c",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistPixel-Grid"
+          ]
+        },
+        {
+          "path": "geist/GeistPixel-Line.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistPixel-Line.ttf",
+          "size": 95804,
+          "sha256": "c744abcc65c25d5c64f659ef8a82e53fe94050b8dc92bfe5e937ebd6a0d7948b",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistPixel-Line"
+          ]
+        },
+        {
+          "path": "geist/GeistPixel-Square.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistPixel-Square.ttf",
+          "size": 94764,
+          "sha256": "c1fbf7316997c1749857708998958e8ca0343416b3f8d2c7156d634a9520e997",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistPixel-Square"
+          ]
+        },
+        {
+          "path": "geist/GeistPixel-Triangle.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistPixel-Triangle.ttf",
+          "size": 194596,
+          "sha256": "981e4e468804f25c299beaa5d8f10054e9f1f74b73fdf7f820fcc7976e309a99",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistPixel-Triangle"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Geist Pixel Circle",
+      "source": "cristianobleve/myfonts",
+      "designer": "Andrés Briganti",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "geist/OFL.txt",
+        "size": 4383,
+        "sha256": "c683bfbcc7e087f5d37a54ef628f10387c451a83ddc459b151403a164ac46c90"
+      },
+      "sample_script": "Latn",
+      "copyright": "Copyright 2026 The Geist Pixel Project Authors (https://github.com/vercel/geistpixel-font.git)",
+      "files": [
+        {
+          "path": "geist/GeistPixel-Circle.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistPixel-Circle.ttf",
+          "size": 320304,
+          "sha256": "9cd6bed2ba14b5a2ff6a04a2fdfafa3fbed201fc858910ef9e78a004206ad6a0",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistPixel-Circle"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Geist Pixel Grid",
+      "source": "cristianobleve/myfonts",
+      "designer": "Andrés Briganti",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "geist/OFL.txt",
+        "size": 4383,
+        "sha256": "c683bfbcc7e087f5d37a54ef628f10387c451a83ddc459b151403a164ac46c90"
+      },
+      "sample_script": "Latn",
+      "copyright": "Copyright 2026 The Geist Pixel Project Authors (https://github.com/vercel/geistpixel-font.git)",
+      "files": [
+        {
+          "path": "geist/GeistPixel-Grid.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistPixel-Grid.ttf",
+          "size": 196564,
+          "sha256": "49e93728ed05157fdeb5258fdee58aa955c44ebede8c59c96dda04e78ce0d90c",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistPixel-Grid"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Geist Pixel Line",
+      "source": "cristianobleve/myfonts",
+      "designer": "Andrés Briganti",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "geist/OFL.txt",
+        "size": 4383,
+        "sha256": "c683bfbcc7e087f5d37a54ef628f10387c451a83ddc459b151403a164ac46c90"
+      },
+      "sample_script": "Latn",
+      "copyright": "Copyright 2026 The Geist Pixel Project Authors (https://github.com/vercel/geistpixel-font.git)",
+      "files": [
+        {
+          "path": "geist/GeistPixel-Line.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistPixel-Line.ttf",
+          "size": 95804,
+          "sha256": "c744abcc65c25d5c64f659ef8a82e53fe94050b8dc92bfe5e937ebd6a0d7948b",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistPixel-Line"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Geist Pixel Square",
+      "source": "cristianobleve/myfonts",
+      "designer": "Andrés Briganti",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "geist/OFL.txt",
+        "size": 4383,
+        "sha256": "c683bfbcc7e087f5d37a54ef628f10387c451a83ddc459b151403a164ac46c90"
+      },
+      "sample_script": "Latn",
+      "copyright": "Copyright 2026 The Geist Pixel Project Authors (https://github.com/vercel/geistpixel-font.git)",
+      "files": [
+        {
+          "path": "geist/GeistPixel-Square.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistPixel-Square.ttf",
+          "size": 94764,
+          "sha256": "c1fbf7316997c1749857708998958e8ca0343416b3f8d2c7156d634a9520e997",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistPixel-Square"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Geist Pixel Triangle",
+      "source": "cristianobleve/myfonts",
+      "designer": "Andrés Briganti",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "geist/OFL.txt",
+        "size": 4383,
+        "sha256": "c683bfbcc7e087f5d37a54ef628f10387c451a83ddc459b151403a164ac46c90"
+      },
+      "sample_script": "Latn",
+      "copyright": "Copyright 2026 The Geist Pixel Project Authors (https://github.com/vercel/geistpixel-font.git)",
+      "files": [
+        {
+          "path": "geist/GeistPixel-Triangle.ttf",
+          "url": "https://fonts.cristianobleve.com/geist/GeistPixel-Triangle.ttf",
+          "size": 194596,
+          "sha256": "981e4e468804f25c299beaa5d8f10054e9f1f74b73fdf7f820fcc7976e309a99",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GeistPixel-Triangle"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Geist Variable",
+      "source": "cristianobleve/myfonts",
+      "designer": "Basement.studio, Andrés Briganti, Mateo Zaragoza",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "geist/OFL.txt",
+        "size": 4383,
+        "sha256": "c683bfbcc7e087f5d37a54ef628f10387c451a83ddc459b151403a164ac46c90"
+      },
+      "sample_script": "Latn",
+      "copyright": "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font)",
+      "files": [
+        {
+          "path": "geist/Geist[wght].ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist%5Bwght%5D.ttf",
+          "size": 169056,
+          "sha256": "cdcc4815cbf5f9882fa74e48f8ab410a0495781a58ff7316570f664e7e987753",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900
+            }
+          ],
+          "postscript": [
+            "Geist-Regular",
+            "Geist-Thin",
+            "Geist-ExtraLight",
+            "Geist-Light",
+            "Geist-Medium",
+            "Geist-SemiBold",
+            "Geist-Bold",
+            "Geist-ExtraBold",
+            "Geist-Black"
+          ],
+          "instances": [
+            {
+              "name": "Thin",
+              "coordinates": {
+                "wght": 100
+              }
+            },
+            {
+              "name": "ExtraLight",
+              "coordinates": {
+                "wght": 200
+              }
+            },
+            {
+              "name": "Light",
+              "coordinates": {
+                "wght": 300
+              }
+            },
+            {
+              "name": "Regular",
+              "coordinates": {
+                "wght": 400
+              }
+            },
+            {
+              "name": "Medium",
+              "coordinates": {
+                "wght": 500
+              }
+            },
+            {
+              "name": "SemiBold",
+              "coordinates": {
+                "wght": 600
+              }
+            },
+            {
+              "name": "Bold",
+              "coordinates": {
+                "wght": 700
+              }
+            },
+            {
+              "name": "ExtraBold",
+              "coordinates": {
+                "wght": 800
+              }
+            },
+            {
+              "name": "Black",
+              "coordinates": {
+                "wght": 900
+              }
+            }
+          ]
+        },
+        {
+          "path": "geist/Geist-Italic[wght].ttf",
+          "url": "https://fonts.cristianobleve.com/geist/Geist-Italic%5Bwght%5D.ttf",
+          "size": 174584,
+          "sha256": "c5db6397dae7993afb72e397277c5a5308ba32de010eb19ec2b8b73f5e9d3ec4",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900
+            }
+          ],
+          "postscript": [
+            "Geist-Italic",
+            "Geist-ThinItalic",
+            "Geist-ExtraLightItalic",
+            "Geist-LightItalic",
+            "Geist-MediumItalic",
+            "Geist-SemiBoldItalic",
+            "Geist-BoldItalic",
+            "Geist-ExtraBoldItalic",
+            "Geist-BlackItalic"
+          ],
+          "instances": [
+            {
+              "name": "Thin Italic",
+              "coordinates": {
+                "wght": 100
+              }
+            },
+            {
+              "name": "ExtraLight Italic",
+              "coordinates": {
+                "wght": 200
+              }
+            },
+            {
+              "name": "Light Italic",
+              "coordinates": {
+                "wght": 300
+              }
+            },
+            {
+              "name": "Italic",
+              "coordinates": {
+                "wght": 400
+              }
+            },
+            {
+              "name": "Medium Italic",
+              "coordinates": {
+                "wght": 500
+              }
+            },
+            {
+              "name": "SemiBold Italic",
+              "coordinates": {
+                "wght": 600
+              }
+            },
+            {
+              "name": "Bold Italic",
+              "coordinates": {
+                "wght": 700
+              }
+            },
+            {
+              "name": "ExtraBold Italic",
+              "coordinates": {
+                "wght": 800
+              }
+            },
+            {
+              "name": "Black Italic",
+              "coordinates": {
+                "wght": 900
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Google Sans Code",
+      "source": "cristianobleve/myfonts",
+      "designer": "Google Sans Code Authors",
+      "categories": [
+        "MONOSPACE"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright 2025 The Google Sans Code Project Authors (github.com/googlefonts/googlesans-code)",
+      "files": [
+        {
+          "path": "googlesanscode/GoogleSansCode-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/googlesanscode/GoogleSansCode-Light.ttf",
+          "size": 58872,
+          "sha256": "735bbf20bfbb0ca772b7b2b929d489da71b37fcd6ad5a1d404409d0f6e8580d1",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GoogleSansCode-Light"
+          ]
+        },
+        {
+          "path": "googlesanscode/GoogleSansCode-LightItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/googlesanscode/GoogleSansCode-LightItalic.ttf",
+          "size": 60732,
+          "sha256": "0f57f292a53d5c9fc3ef72aff58449a6a6e3b1d1fef9d1afffe1968fc4dee075",
+          "style": "italic",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GoogleSansCode-LightItalic"
+          ]
+        },
+        {
+          "path": "googlesanscode/GoogleSansCode-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/googlesanscode/GoogleSansCode-Regular.ttf",
+          "size": 58808,
+          "sha256": "7bb78d55c50964b72a28403f34884386f85e23d400a20713efca66f33da73c62",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GoogleSansCode-Regular"
+          ]
+        },
+        {
+          "path": "googlesanscode/GoogleSansCode-Italic.ttf",
+          "url": "https://fonts.cristianobleve.com/googlesanscode/GoogleSansCode-Italic.ttf",
+          "size": 60576,
+          "sha256": "f77328867500e75bab74ad1d6ffc0b3599e340d292ce00155a7d878d244aac85",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GoogleSansCode-Italic"
+          ]
+        },
+        {
+          "path": "googlesanscode/GoogleSansCode-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/googlesanscode/GoogleSansCode-Medium.ttf",
+          "size": 58900,
+          "sha256": "3633b6ce49c874a26e96a190aa6710dad6f28443ca10d41de1eb913d9352e861",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GoogleSansCode-Medium"
+          ]
+        },
+        {
+          "path": "googlesanscode/GoogleSansCode-MediumItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/googlesanscode/GoogleSansCode-MediumItalic.ttf",
+          "size": 60828,
+          "sha256": "9e552b0f0f1f284c7a8201d844ae27df5b6974414b8c63b395cbd9ceed6f6415",
+          "style": "italic",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GoogleSansCode-MediumItalic"
+          ]
+        },
+        {
+          "path": "googlesanscode/GoogleSansCode-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/googlesanscode/GoogleSansCode-SemiBold.ttf",
+          "size": 59256,
+          "sha256": "fb3b38a901db3cb4b8fe926e37bfb255f024c8596bda77433c4d22f94d4f6b7f",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GoogleSansCode-SemiBold"
+          ]
+        },
+        {
+          "path": "googlesanscode/GoogleSansCode-SemiBoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/googlesanscode/GoogleSansCode-SemiBoldItalic.ttf",
+          "size": 61224,
+          "sha256": "db5c6386d03c981c30905b991b39e7b1262ea35d1776830d5138f9d8f56bd42f",
+          "style": "italic",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GoogleSansCode-SemiBoldItalic"
+          ]
+        },
+        {
+          "path": "googlesanscode/GoogleSansCode-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/googlesanscode/GoogleSansCode-Bold.ttf",
+          "size": 59280,
+          "sha256": "06676df5173be0c98ead8929f3cafe24224c73bd2b34a9d1a5a2c11d8d302b5d",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GoogleSansCode-Bold"
+          ]
+        },
+        {
+          "path": "googlesanscode/GoogleSansCode-ExtraBold.ttf",
+          "url": "https://fonts.cristianobleve.com/googlesanscode/GoogleSansCode-ExtraBold.ttf",
+          "size": 59600,
+          "sha256": "ae315257041eeb4a51715f0e52957f3d916af8993fbdf97278fdf9cc05f3714c",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GoogleSansCode-ExtraBold"
+          ]
+        },
+        {
+          "path": "googlesanscode/GoogleSansCode-BoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/googlesanscode/GoogleSansCode-BoldItalic.ttf",
+          "size": 61232,
+          "sha256": "168704296ed2382a36a75a2f4375440d05f5c7d3e87f5055e8dddb0174122d3a",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GoogleSansCode-BoldItalic"
+          ]
+        },
+        {
+          "path": "googlesanscode/GoogleSansCode-ExtraBoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/googlesanscode/GoogleSansCode-ExtraBoldItalic.ttf",
+          "size": 61524,
+          "sha256": "af08cb0a7b2d9caaf3cc8ee5ff1d9f33a35de95c0761579144ccacb81a5d3e62",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "GoogleSansCode-ExtraBoldItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Matter",
+      "source": "cristianobleve/myfonts",
+      "designer": "Martin V?cha",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright © 2016 by Martin V?cha. All rights reserved. |DCNT",
+      "files": [
+        {
+          "path": "matter/Matter-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/matter/Matter-Light.ttf",
+          "size": 79836,
+          "sha256": "7f08530bbf11a6c859e152d3818cd66d393e3c8378f96d7b205504cb9821e7c2",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Matter-Light"
+          ]
+        },
+        {
+          "path": "matter/Matter-LightItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/matter/Matter-LightItalic.ttf",
+          "size": 83344,
+          "sha256": "4cd33cbb7c3f43f4d89604aabdd30bf03148e979500225edddf581cc4c5943ee",
+          "style": "italic",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Matter-LightItalic"
+          ]
+        },
+        {
+          "path": "matter/Matter-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/matter/Matter-Regular.ttf",
+          "size": 81140,
+          "sha256": "4f9296da9e80140639aaad30b4e5486e03011ba7a50f47cbd63adf91a7d10e84",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Matter-Regular"
+          ]
+        },
+        {
+          "path": "matter/Matter-RegularItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/matter/Matter-RegularItalic.ttf",
+          "size": 85876,
+          "sha256": "3d71a7964dbc20d71ca2fa01e0eb56e7e95ac4acf9ced37d867bb326fa57ee8d",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Matter-RegularItalic"
+          ]
+        },
+        {
+          "path": "matter/Matter-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/matter/Matter-Medium.ttf",
+          "size": 85516,
+          "sha256": "1f2c67b4ce3f23055cfcae7e1a0e3c8de874f6f9b2c144024fedb0840e809e82",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Matter-Medium"
+          ]
+        },
+        {
+          "path": "matter/Matter-MediumItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/matter/Matter-MediumItalic.ttf",
+          "size": 85692,
+          "sha256": "d30e8bbb33c244428a59e96b9f54eac24d7f75282704772cf656dfbbba79638f",
+          "style": "italic",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Matter-MediumItalic"
+          ]
+        },
+        {
+          "path": "matter/Matter-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/matter/Matter-SemiBold.ttf",
+          "size": 84956,
+          "sha256": "4b139cc9cf5137b5f57af864f7bf515f2a6f203433cf1b7281af7fdaa20328e9",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Matter-SemiBold"
+          ]
+        },
+        {
+          "path": "matter/Matter-SemiBoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/matter/Matter-SemiBoldItalic.ttf",
+          "size": 85240,
+          "sha256": "f1c23bcb2340bd5fa716b13dcf85e853d33f4a5539fa89efb1cccd7104369f12",
+          "style": "italic",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Matter-SemiBoldItalic"
+          ]
+        },
+        {
+          "path": "matter/Matter-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/matter/Matter-Bold.ttf",
+          "size": 80396,
+          "sha256": "f75ef38040e6a2b9d9628a09473181ec19183878895c225eb2bb3fbc6b238e36",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Matter-Bold"
+          ]
+        },
+        {
+          "path": "matter/Matter-BoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/matter/Matter-BoldItalic.ttf",
+          "size": 83668,
+          "sha256": "c58a9d1031c342f54ee809f52d0a0a49460d0ca6debe45db4bec56ce4a30ace2",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Matter-BoldItalic"
+          ]
+        },
+        {
+          "path": "matter/Matter-Heavy.ttf",
+          "url": "https://fonts.cristianobleve.com/matter/Matter-Heavy.ttf",
+          "size": 79916,
+          "sha256": "d55dd5e12065bc775d0e54ab98fd7e09dcc47d18097c21ecfec9d42f424f5ba6",
+          "style": "normal",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Matter-Heavy"
+          ]
+        },
+        {
+          "path": "matter/Matter-HeavyItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/matter/Matter-HeavyItalic.ttf",
+          "size": 84784,
+          "sha256": "95a8d7bdfee8953f83aeaa3dfe7afc7a510c730dd1b18bb1b2d7e5cba43c5c9d",
+          "style": "italic",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Matter-HeavyItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "OpenAI Sans",
+      "source": "cristianobleve/myfonts",
+      "designer": "Dinamo Typefaces GmbH",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "OpenAI OpCo. L.L.C.",
+      "files": [
+        {
+          "path": "openaisans/OpenAISans-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/openaisans/OpenAISans-Light.ttf",
+          "size": 136172,
+          "sha256": "f0fe0b01ca60822f59536a36efa41ba179e557247f3d4f26c948ed8c8d2b5e6a",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "OpenAISans-Light"
+          ]
+        },
+        {
+          "path": "openaisans/OpenAISans-LightItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/openaisans/OpenAISans-LightItalic.ttf",
+          "size": 139304,
+          "sha256": "cb539b98b8d753adffeb4058f209499913e09222e9993fada2cd4fe89df0d60d",
+          "style": "italic",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "OpenAISans-LightItalic"
+          ]
+        },
+        {
+          "path": "openaisans/OpenAISans-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/openaisans/OpenAISans-Regular.ttf",
+          "size": 139664,
+          "sha256": "dc112ef0dd7ca28a37ad73a2d69ec7956424bf5a304eac5a5b52d3478d59ebdd",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "OpenAISans-Regular"
+          ]
+        },
+        {
+          "path": "openaisans/OpenAISans-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/openaisans/OpenAISans-Medium.ttf",
+          "size": 144092,
+          "sha256": "fd561fab1687fe7c14a5dfa87ff6c411a8c3b18456e1c42c9ec8632e2b9029a8",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "OpenAISans-Medium"
+          ]
+        },
+        {
+          "path": "openaisans/OpenAISans-MediumItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/openaisans/OpenAISans-MediumItalic.ttf",
+          "size": 148988,
+          "sha256": "067be266806b984daafb99b63333c59909fc341014c8cca737de6b9354324021",
+          "style": "italic",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "OpenAISans-MediumItalic"
+          ]
+        },
+        {
+          "path": "openaisans/OpenAISans-Semibold.ttf",
+          "url": "https://fonts.cristianobleve.com/openaisans/OpenAISans-Semibold.ttf",
+          "size": 144412,
+          "sha256": "9f0decbe06db87aa9fc4578b527c80d09694ef59549ee6d89241362a69166bd0",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "OpenAISans-Semibold"
+          ]
+        },
+        {
+          "path": "openaisans/OpenAISans-SemiboldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/openaisans/OpenAISans-SemiboldItalic.ttf",
+          "size": 150160,
+          "sha256": "1a57d761c13722a757ca129a682d451827ead7cfe396ca7442879eef079f7b02",
+          "style": "italic",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "OpenAISans-SemiboldItalic"
+          ]
+        },
+        {
+          "path": "openaisans/OpenAISans-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/openaisans/OpenAISans-Bold.ttf",
+          "size": 144180,
+          "sha256": "8f56a024c13e68e8319e27e4db0afb2e827710082e406a7b22834a47b0ba170e",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "OpenAISans-Bold"
+          ]
+        },
+        {
+          "path": "openaisans/OpenAISans-BoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/openaisans/OpenAISans-BoldItalic.ttf",
+          "size": 149272,
+          "sha256": "e1423435061d13b090d6445882e4efe4417ac449da06ceb72bb8010d50e55d79",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "OpenAISans-BoldItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "OpenAI Sans Book",
+      "source": "cristianobleve/myfonts",
+      "designer": "Dinamo Typefaces GmbH",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "OpenAI OpCo. L.L.C.",
+      "files": [
+        {
+          "path": "openaisans/OpenAISans-RegularItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/openaisans/OpenAISans-RegularItalic.ttf",
+          "size": 142232,
+          "sha256": "b09249239b6eb2c4a12d9b98f0cfd4087634bd1c006039b9dfe8f56191d6c901",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "OpenAISans-RegularItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Satoshi",
+      "source": "cristianobleve/myfonts",
+      "designer": "Deni Anggara",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright 2017-2021 Indian Type Foundry. All rights reserved.",
+      "files": [
+        {
+          "path": "satoshi/Satoshi-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/satoshi/Satoshi-Light.ttf",
+          "size": 76508,
+          "sha256": "d1ef0749ca3ed129d76ae906a39f8b93a1311a2640dc2cfc6bf478dc15a86c08",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Satoshi-Light"
+          ]
+        },
+        {
+          "path": "satoshi/Satoshi-LightItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/satoshi/Satoshi-LightItalic.ttf",
+          "size": 79324,
+          "sha256": "098f5cbe464b94407433015d15a31185419be01815bd3a4595a484881caaca65",
+          "style": "italic",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Satoshi-LightItalic"
+          ]
+        },
+        {
+          "path": "satoshi/Satoshi-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/satoshi/Satoshi-Regular.ttf",
+          "size": 77836,
+          "sha256": "2f7301f3e9a9389b2deea3a23364343afb677ce521d808d37235a50d02df89b4",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Satoshi-Regular"
+          ]
+        },
+        {
+          "path": "satoshi/Satoshi-Italic.ttf",
+          "url": "https://fonts.cristianobleve.com/satoshi/Satoshi-Italic.ttf",
+          "size": 80472,
+          "sha256": "1344bda8f8f73587cec8b50cb6f0755bf3309c7665fe7288e6b2e80204a01bed",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Satoshi-Italic"
+          ]
+        },
+        {
+          "path": "satoshi/Satoshi-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/satoshi/Satoshi-Medium.ttf",
+          "size": 78188,
+          "sha256": "d78e3e8547a145e74124c1a76a658087f9ee4e62e7a485e2320ad32f2c4b5a19",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Satoshi-Medium"
+          ]
+        },
+        {
+          "path": "satoshi/Satoshi-MediumItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/satoshi/Satoshi-MediumItalic.ttf",
+          "size": 80736,
+          "sha256": "4a1690761368b9d0e9698b5c2fb96f360239f10ccdba491563df4387d78ef916",
+          "style": "italic",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Satoshi-MediumItalic"
+          ]
+        },
+        {
+          "path": "satoshi/Satoshi-Black.ttf",
+          "url": "https://fonts.cristianobleve.com/satoshi/Satoshi-Black.ttf",
+          "size": 78296,
+          "sha256": "29c21fd176c361e68a725ee8d848813b6a1638039c66f494703dc3be0d9ea4ac",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Satoshi-Black"
+          ]
+        },
+        {
+          "path": "satoshi/Satoshi-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/satoshi/Satoshi-Bold.ttf",
+          "size": 78040,
+          "sha256": "6a91536eb42667d94859e869a596a47cf0a4440e449d74cee00341920ddd8ef2",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Satoshi-Bold"
+          ]
+        },
+        {
+          "path": "satoshi/Satoshi-BlackItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/satoshi/Satoshi-BlackItalic.ttf",
+          "size": 80888,
+          "sha256": "8b5e973ce43eff5ca4b50583a379fac5d361765dac140b5b8fac7e864fb28af3",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Satoshi-BlackItalic"
+          ]
+        },
+        {
+          "path": "satoshi/Satoshi-BoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/satoshi/Satoshi-BoldItalic.ttf",
+          "size": 80552,
+          "sha256": "969060e6478cec78951558f8a443426de009e12743228a1504c057510bcadd80",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Satoshi-BoldItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Satoshi Variable",
+      "source": "cristianobleve/myfonts",
+      "designer": "Deni Anggara",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright 2017-2021 Indian Type Foundry. All rights reserved.",
+      "files": [
+        {
+          "path": "satoshi/SatoshiVariable-BoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/satoshi/SatoshiVariable-BoldItalic.ttf",
+          "size": 86304,
+          "sha256": "10623fbae86489004bb801400201594b9472ca5693011cca8774428f44380db8",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "SatoshiVariable-BoldItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Scene Pro",
+      "source": "cristianobleve/myfonts",
+      "designer": "",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Digitised data (c) 2002 Monotype Imaging, Inc. All Rights Reserved.",
+      "files": [
+        {
+          "path": "scenepro/ScenePro-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/scenepro/ScenePro-Light.ttf",
+          "size": 87436,
+          "sha256": "06e157a7b382e77f308b2ad733d24e8db00daa389e1f6e3235c0a72f7a543ca1",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "ScenePro-Light"
+          ]
+        },
+        {
+          "path": "scenepro/ScenePro-LightItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/scenepro/ScenePro-LightItalic.ttf",
+          "size": 92756,
+          "sha256": "1c95712f4069794ba0fd6945dbd55b17e534ed621837a64b7646977e0ba3e993",
+          "style": "italic",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "ScenePro-LightItalic"
+          ]
+        },
+        {
+          "path": "scenepro/ScenePro-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/scenepro/ScenePro-Regular.ttf",
+          "size": 90720,
+          "sha256": "bc42fd3ac64da80a265518afa99ea19529e6842115a0db4eead3aaaaef0b347c",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "ScenePro-Regular"
+          ]
+        },
+        {
+          "path": "scenepro/ScenePro-Italic.ttf",
+          "url": "https://fonts.cristianobleve.com/scenepro/ScenePro-Italic.ttf",
+          "size": 92648,
+          "sha256": "eb28c209d2998eb1234927982350b0b978d1d0b51d195cb598c0623392d82f24",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "ScenePro-Italic"
+          ]
+        },
+        {
+          "path": "scenepro/ScenePro-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/scenepro/ScenePro-Medium.ttf",
+          "size": 81536,
+          "sha256": "7accaf1a4b09698e9cd32486725685b06fab63847e0ccef5a0f12577f452869e",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "ScenePro-Medium"
+          ]
+        },
+        {
+          "path": "scenepro/ScenePro-MediumItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/scenepro/ScenePro-MediumItalic.ttf",
+          "size": 91460,
+          "sha256": "b3ac6cfaf35752c1d5e2b5001ae695ff5e6d2aa18657bd30dceac98063f6a7e0",
+          "style": "italic",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "ScenePro-MediumItalic"
+          ]
+        },
+        {
+          "path": "scenepro/ScenePro-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/scenepro/ScenePro-Bold.ttf",
+          "size": 89032,
+          "sha256": "e173817b92a7ebf5bf4e9eb49b5d94788591ec6d2d2adada5c2aed314266d123",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "ScenePro-Bold"
+          ]
+        },
+        {
+          "path": "scenepro/ScenePro-BoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/scenepro/ScenePro-BoldItalic.ttf",
+          "size": 94960,
+          "sha256": "f11108c8c1a7646d1efc67d6600b219a9acb667eb9ad059012a3f5e11ab94caf",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "ScenePro-BoldItalic"
+          ]
+        },
+        {
+          "path": "scenepro/ScenePro-Black.ttf",
+          "url": "https://fonts.cristianobleve.com/scenepro/ScenePro-Black.ttf",
+          "size": 88184,
+          "sha256": "91c1779037f491e15b3b7171517902f046fa158d040a7b0b190d7efa95166453",
+          "style": "normal",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "ScenePro-Black"
+          ]
+        },
+        {
+          "path": "scenepro/ScenePro-UltraBlack.ttf",
+          "url": "https://fonts.cristianobleve.com/scenepro/ScenePro-UltraBlack.ttf",
+          "size": 91268,
+          "sha256": "533c021b8db5156f02c5efe7b76bb0db11ff9ff95aa7352ea3d4a109a2adb67f",
+          "style": "normal",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "ScenePro-UltraBlack"
+          ]
+        },
+        {
+          "path": "scenepro/ScenePro-BlackItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/scenepro/ScenePro-BlackItalic.ttf",
+          "size": 94536,
+          "sha256": "08f218b80584f743408ae251ad93728af376d571b96709f3583862bd7c7e3f13",
+          "style": "italic",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "ScenePro-BlackItalic"
+          ]
+        },
+        {
+          "path": "scenepro/ScenePro-UltraBlackIt.ttf",
+          "url": "https://fonts.cristianobleve.com/scenepro/ScenePro-UltraBlackIt.ttf",
+          "size": 95936,
+          "sha256": "ae07d3a3cedb41f0e4ae6737e0432039b9e2c13f63ae6f0d513e2c599b81b5f4",
+          "style": "italic",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "ScenePro-UltraBlackIt"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Space Mono",
+      "source": "cristianobleve/myfonts",
+      "designer": "Colophon Foundry + Benjamin Critton",
+      "categories": [
+        "MONOSPACE"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright 2016 The Space Mono Project Authors (https://github.com/googlefonts/spacemono)",
+      "files": [
+        {
+          "path": "spacemono/SpaceMono-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/spacemono/SpaceMono-Regular.ttf",
+          "size": 105704,
+          "sha256": "ffd4eaca4273244046b307ca609548dd7cfdf09f01f3b4a587db74d2c0189724",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "SpaceMono-Regular"
+          ]
+        },
+        {
+          "path": "spacemono/SpaceMono-Italic.ttf",
+          "url": "https://fonts.cristianobleve.com/spacemono/SpaceMono-Italic.ttf",
+          "size": 114380,
+          "sha256": "e4359dccb8d119ac9e6e84be963739d0646ef8dcc069a233c4c96eb4af84cdbf",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "SpaceMono-Italic"
+          ]
+        },
+        {
+          "path": "spacemono/SpaceMono-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/spacemono/SpaceMono-Bold.ttf",
+          "size": 104600,
+          "sha256": "7a113082c463345d616ec68f91e2a5f15df8d31d36f606fc7532337456d2692f",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "SpaceMono-Bold"
+          ]
+        },
+        {
+          "path": "spacemono/SpaceMono-BoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/spacemono/SpaceMono-BoldItalic.ttf",
+          "size": 104768,
+          "sha256": "fc022da50ce127511a416a474f4d22b5dde3d8dfc4620a0b71bab8539fb71236",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "SpaceMono-BoldItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "TitlingGothicFB Normal",
+      "source": "cristianobleve/myfonts",
+      "designer": "David Berlow",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "[c] Copyright 2003-2004, The Font Bureau, Inc. Designed by David Berlow. All rights reserved.",
+      "files": [
+        {
+          "path": "titlinggothicfb/TitlingGothicFBNormal-Thin.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBNormal-Thin.ttf",
+          "size": 38676,
+          "sha256": "667c166c15a9076e2fc48883e3848a36214f30d4753eac0259b8a2bd96265cb7",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBNormal-Thin"
+          ]
+        },
+        {
+          "path": "titlinggothicfb/TitlingGothicFBNormal-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBNormal-Light.ttf",
+          "size": 42424,
+          "sha256": "90c069ccd50819344e07f1cfef0bf94dd617baf0db4ed20534ac0e438af97c9a",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBNormal-Light"
+          ]
+        },
+        {
+          "path": "titlinggothicfb/TitlingGothicFBNormal-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBNormal-Regular.ttf",
+          "size": 42564,
+          "sha256": "dd08c56457979700af1950d7c969454eb3d4f6666c5bb431c5853541ea15087d",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBNormal-Regular"
+          ]
+        },
+        {
+          "path": "titlinggothicfb/TitlingGothicFBNormal-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBNormal-Medium.ttf",
+          "size": 44540,
+          "sha256": "933487a2e76fc7bc145014ddb563764c2c0cc76f6ca8c60e8d0c7808c2ae9ace",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBNormal-Medium"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "TitlingGothicFB Normal Standard",
+      "source": "cristianobleve/myfonts",
+      "designer": "David Berlow",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "[c] Copyright 2003-2004, The Font Bureau, Inc. Designed by David Berlow. All rights reserved.",
+      "files": [
+        {
+          "path": "titlinggothicfb/TitlingGothicFBNormal-Standard.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBNormal-Standard.ttf",
+          "size": 44116,
+          "sha256": "d023262b8e49dfacbb1220c7e8b644d0f8b88c2d739611cf8d8ab4a9feddc0cd",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBNormal-Standard"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "TitlingGothicFB Skyline",
+      "source": "cristianobleve/myfonts",
+      "designer": "David Berlow",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "[c] Copyright 2003-2004, The Font Bureau, Inc. Designed by David Berlow. All rights reserved.",
+      "files": [
+        {
+          "path": "titlinggothicfb/TitlingGothicFBSkyline-Thin.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBSkyline-Thin.ttf",
+          "size": 32408,
+          "sha256": "2ae5f1c605419a5b7f1f4e9d9e7b3b8b85e9a30a8df3ac35de8ba9fb23129cf6",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBSkyline-Thin"
+          ]
+        },
+        {
+          "path": "titlinggothicfb/TitlingGothicFBSkyline-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBSkyline-Light.ttf",
+          "size": 36124,
+          "sha256": "c8498fe71525f1a3f25db29caed0061917c4b099964a2ca271aa0eedeea7102a",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBSkyline-Light"
+          ]
+        },
+        {
+          "path": "titlinggothicfb/TitlingGothicFBSkyline-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBSkyline-Regular.ttf",
+          "size": 37332,
+          "sha256": "7679a4d8ad3a253de140bed8e2bcd85000435ad849b4be5192f5edf8fc37d0cb",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBSkyline-Regular"
+          ]
+        },
+        {
+          "path": "titlinggothicfb/TitlingGothicFBSkyline-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBSkyline-Medium.ttf",
+          "size": 38240,
+          "sha256": "225217bb078c0bd7f0e1461c6c8f0cf00876f09a308d3aa4cb8642050a279ad1",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBSkyline-Medium"
+          ]
+        },
+        {
+          "path": "titlinggothicfb/TitlingGothicFBSkyline-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBSkyline-Bold.ttf",
+          "size": 38736,
+          "sha256": "f534bf5527488c05c75b27653e2899fab7990bd57a2b38ba188b732be3da5458",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBSkyline-Bold"
+          ]
+        },
+        {
+          "path": "titlinggothicfb/TitlingGothicFBSkyline-Black.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBSkyline-Black.ttf",
+          "size": 37756,
+          "sha256": "93bd6fe19e1750fb83d5678f124d8e0b0294d24d604c55b75f9bc8b5639c616f",
+          "style": "normal",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBSkyline-Black"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "TitlingGothicFB Skyline Standard",
+      "source": "cristianobleve/myfonts",
+      "designer": "David Berlow",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "[c] Copyright 2003-2004, The Font Bureau, Inc. Designed by David Berlow. All rights reserved.",
+      "files": [
+        {
+          "path": "titlinggothicfb/TitlingGothicFBSkyline-Standard.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBSkyline-Standard.ttf",
+          "size": 37544,
+          "sha256": "7fa59b2155f60201c763b0801e60b743f2201f5cdce68fc2275bf1fb8e6eb98d",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBSkyline-Standard"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "TitlingGothicFB Wide",
+      "source": "cristianobleve/myfonts",
+      "designer": "David Berlow",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "[c] Copyright 2003-2004, The Font Bureau, Inc. Designed by David Berlow. All rights reserved.",
+      "files": [
+        {
+          "path": "titlinggothicfb/TitlingGothicFBWide-Thin.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBWide-Thin.ttf",
+          "size": 40344,
+          "sha256": "6c78b241c7f4dac0ad2f224b26f5057b47f0bb8d43234317c533ed72d989ab66",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBWide-Thin"
+          ]
+        },
+        {
+          "path": "titlinggothicfb/TitlingGothicFBWide-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBWide-Light.ttf",
+          "size": 41232,
+          "sha256": "3f63da2f73abf48c37fadbd87f031c4c2805ca539a9c472bbe2d792df10b5c9e",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBWide-Light"
+          ]
+        },
+        {
+          "path": "titlinggothicfb/TitlingGothicFBWide-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBWide-Regular.ttf",
+          "size": 44204,
+          "sha256": "09b94e8e4f7112ac5c5646a2aafb61e6821b523579b7312a9f6c1b22a4609bc0",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBWide-Regular"
+          ]
+        },
+        {
+          "path": "titlinggothicfb/TitlingGothicFBWide-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBWide-Medium.ttf",
+          "size": 45324,
+          "sha256": "e074f458a528a04d061fd9ab7740e93fda357a4c0f8fb8ffda9e518560e74f22",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBWide-Medium"
+          ]
+        },
+        {
+          "path": "titlinggothicfb/TitlingGothicFBWide-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBWide-Bold.ttf",
+          "size": 45820,
+          "sha256": "e1be6ad37ea1e4973b91ad0b8393d9d8093b8544ec2e59a6bafbb0cf9d6740bc",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBWide-Bold"
+          ]
+        },
+        {
+          "path": "titlinggothicfb/TitlingGothicFBWide-Black.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBWide-Black.ttf",
+          "size": 43684,
+          "sha256": "701d217e6bd93b167e6147a0d20e6d33400d69e301045ff652efa77e265dd476",
+          "style": "normal",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBWide-Black"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "TitlingGothicFB Wide Standard",
+      "source": "cristianobleve/myfonts",
+      "designer": "David Berlow",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "[c] Copyright 2003-2004, The Font Bureau, Inc. Designed by David Berlow. All rights reserved.",
+      "files": [
+        {
+          "path": "titlinggothicfb/TitlingGothicFBWide-Standard.ttf",
+          "url": "https://fonts.cristianobleve.com/titlinggothicfb/TitlingGothicFBWide-Standard.ttf",
+          "size": 44748,
+          "sha256": "cec8507f6fd09ae5ba9eba513d46afca44c729242b0724e8d5ca7563d4c60c5d",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TitlingGothicFBWide-Standard"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "TNT Digital",
+      "source": "cristianobleve/myfonts",
+      "designer": "Ryan Williamson, Leo Philips",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "TM & Ⓒ Turner Broadcasting System, Inc. A WarnerMedia Company. All Rights Reserved.",
+      "files": [
+        {
+          "path": "tntdigital/TNTDigital-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/tntdigital/TNTDigital-Regular.ttf",
+          "size": 105484,
+          "sha256": "8d9ee642e996271087f672f68a890090e563fb13ca1a2ff7e04eeed1d8de2bc8",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TNTDigital-Regular"
+          ]
+        },
+        {
+          "path": "tntdigital/TNTDigital-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/tntdigital/TNTDigital-Medium.ttf",
+          "size": 105600,
+          "sha256": "1dc606331b82e0717049c2d748722b3f8efc885b5478a0f5eb8f4a3f546fd0bf",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TNTDigital-Medium"
+          ]
+        },
+        {
+          "path": "tntdigital/TNTDigital-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/tntdigital/TNTDigital-Bold.ttf",
+          "size": 105364,
+          "sha256": "8a7e4c2f3400eacba2a0b722dfc1bb6911e6c33a152cf718898f9b0ed2ca4b3b",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TNTDigital-Bold"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "TNT Digital Compressed",
+      "source": "cristianobleve/myfonts",
+      "designer": "Ryan Williamson, Leo Philips",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "TM & Ⓒ Turner Broadcasting System, Inc. A WarnerMedia Company. All Rights Reserved.",
+      "files": [
+        {
+          "path": "tntdigital/TNTDigitalCompressed-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/tntdigital/TNTDigitalCompressed-Medium.ttf",
+          "size": 118580,
+          "sha256": "0b7cd4bf20e7d036bc1ba715c1ec287081b59c7ef4b8f65809fa2be086b213b5",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "TNTDigitalCompressed-Medium"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,495 @@
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-Thin.woff2') format('woff2'),
+        url('Geist-Thin.ttf') format('truetype'),
+        url('Geist-Thin.otf') format('opentype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-ThinItalic.woff2') format('woff2'),
+        url('Geist-ThinItalic.ttf') format('truetype'),
+        url('Geist-ThinItalic.otf') format('opentype');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-ExtraLight.woff2') format('woff2'),
+        url('Geist-ExtraLight.ttf') format('truetype'),
+        url('Geist-ExtraLight.otf') format('opentype');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-ExtraLightItalic.woff2') format('woff2'),
+        url('Geist-ExtraLightItalic.ttf') format('truetype'),
+        url('Geist-ExtraLightItalic.otf') format('opentype');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-Light.woff2') format('woff2'),
+        url('Geist-Light.ttf') format('truetype'),
+        url('Geist-Light.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-LightItalic.woff2') format('woff2'),
+        url('Geist-LightItalic.ttf') format('truetype'),
+        url('Geist-LightItalic.otf') format('opentype');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-Regular.woff2') format('woff2'),
+        url('Geist-Regular.ttf') format('truetype'),
+        url('Geist-Regular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-Italic.woff2') format('woff2'),
+        url('Geist-Italic.ttf') format('truetype'),
+        url('Geist-Italic.otf') format('opentype');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-Medium.woff2') format('woff2'),
+        url('Geist-Medium.ttf') format('truetype'),
+        url('Geist-Medium.otf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-MediumItalic.woff2') format('woff2'),
+        url('Geist-MediumItalic.ttf') format('truetype'),
+        url('Geist-MediumItalic.otf') format('opentype');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-SemiBold.woff2') format('woff2'),
+        url('Geist-SemiBold.ttf') format('truetype'),
+        url('Geist-SemiBold.otf') format('opentype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-SemiBoldItalic.woff2') format('woff2'),
+        url('Geist-SemiBoldItalic.ttf') format('truetype'),
+        url('Geist-SemiBoldItalic.otf') format('opentype');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-Bold.woff2') format('woff2'),
+        url('Geist-Bold.ttf') format('truetype'),
+        url('Geist-Bold.otf') format('opentype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-BoldItalic.woff2') format('woff2'),
+        url('Geist-BoldItalic.ttf') format('truetype'),
+        url('Geist-BoldItalic.otf') format('opentype');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-ExtraBold.woff2') format('woff2'),
+        url('Geist-ExtraBold.ttf') format('truetype'),
+        url('Geist-ExtraBold.otf') format('opentype');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-ExtraBoldItalic.woff2') format('woff2'),
+        url('Geist-ExtraBoldItalic.ttf') format('truetype'),
+        url('Geist-ExtraBoldItalic.otf') format('opentype');
+    font-weight: 800;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-Black.woff2') format('woff2'),
+        url('Geist-Black.ttf') format('truetype'),
+        url('Geist-Black.otf') format('opentype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('Geist-BlackItalic.woff2') format('woff2'),
+        url('Geist-BlackItalic.ttf') format('truetype'),
+        url('Geist-BlackItalic.otf') format('opentype');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Variable';
+    src: url('Geist[wght].woff2') format('woff2'),
+        url('Geist[wght].ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Variable';
+    src: url('Geist-Italic[wght].woff2') format('woff2'),
+        url('Geist-Italic[wght].ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-Thin.woff2') format('woff2'),
+        url('GeistMono-Thin.ttf') format('truetype'),
+        url('GeistMono-Thin.otf') format('opentype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-ThinItalic.woff2') format('woff2'),
+        url('GeistMono-ThinItalic.ttf') format('truetype'),
+        url('GeistMono-ThinItalic.otf') format('opentype');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-ExtraLight.woff2') format('woff2'),
+        url('GeistMono-ExtraLight.ttf') format('truetype'),
+        url('GeistMono-ExtraLight.otf') format('opentype');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-ExtraLightItalic.woff2') format('woff2'),
+        url('GeistMono-ExtraLightItalic.ttf') format('truetype'),
+        url('GeistMono-ExtraLightItalic.otf') format('opentype');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-Light.woff2') format('woff2'),
+        url('GeistMono-Light.ttf') format('truetype'),
+        url('GeistMono-Light.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-LightItalic.woff2') format('woff2'),
+        url('GeistMono-LightItalic.ttf') format('truetype'),
+        url('GeistMono-LightItalic.otf') format('opentype');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-Regular.woff2') format('woff2'),
+        url('GeistMono-Regular.ttf') format('truetype'),
+        url('GeistMono-Regular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-Italic.woff2') format('woff2'),
+        url('GeistMono-Italic.ttf') format('truetype'),
+        url('GeistMono-Italic.otf') format('opentype');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-Medium.woff2') format('woff2'),
+        url('GeistMono-Medium.ttf') format('truetype'),
+        url('GeistMono-Medium.otf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-MediumItalic.woff2') format('woff2'),
+        url('GeistMono-MediumItalic.ttf') format('truetype'),
+        url('GeistMono-MediumItalic.otf') format('opentype');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-SemiBold.woff2') format('woff2'),
+        url('GeistMono-SemiBold.ttf') format('truetype'),
+        url('GeistMono-SemiBold.otf') format('opentype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-SemiBoldItalic.woff2') format('woff2'),
+        url('GeistMono-SemiBoldItalic.ttf') format('truetype'),
+        url('GeistMono-SemiBoldItalic.otf') format('opentype');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-Bold.woff2') format('woff2'),
+        url('GeistMono-Bold.ttf') format('truetype'),
+        url('GeistMono-Bold.otf') format('opentype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-BoldItalic.woff2') format('woff2'),
+        url('GeistMono-BoldItalic.ttf') format('truetype'),
+        url('GeistMono-BoldItalic.otf') format('opentype');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-ExtraBold.woff2') format('woff2'),
+        url('GeistMono-ExtraBold.ttf') format('truetype'),
+        url('GeistMono-ExtraBold.otf') format('opentype');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-ExtraBoldItalic.woff2') format('woff2'),
+        url('GeistMono-ExtraBoldItalic.ttf') format('truetype'),
+        url('GeistMono-ExtraBoldItalic.otf') format('opentype');
+    font-weight: 800;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-Black.woff2') format('woff2'),
+        url('GeistMono-Black.ttf') format('truetype'),
+        url('GeistMono-Black.otf') format('opentype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    src: url('GeistMono-BlackItalic.woff2') format('woff2'),
+        url('GeistMono-BlackItalic.ttf') format('truetype'),
+        url('GeistMono-BlackItalic.otf') format('opentype');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono Variable';
+    src: url('GeistMono[wght].woff2') format('woff2'),
+        url('GeistMono[wght].ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Mono Variable';
+    src: url('GeistMono-Italic[wght].woff2') format('woff2'),
+        url('GeistMono-Italic[wght].ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Pixel Circle';
+    src: url('GeistPixel-Circle.woff2') format('woff2'),
+        url('GeistPixel-Circle.ttf') format('truetype'),
+        url('GeistPixel-Circle.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Pixel';
+    src: url('GeistPixel-Circle.woff2') format('woff2'),
+        url('GeistPixel-Circle.ttf') format('truetype'),
+        url('GeistPixel-Circle.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Pixel Grid';
+    src: url('GeistPixel-Grid.woff2') format('woff2'),
+        url('GeistPixel-Grid.ttf') format('truetype'),
+        url('GeistPixel-Grid.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Pixel';
+    src: url('GeistPixel-Grid.woff2') format('woff2'),
+        url('GeistPixel-Grid.ttf') format('truetype'),
+        url('GeistPixel-Grid.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Pixel Line';
+    src: url('GeistPixel-Line.woff2') format('woff2'),
+        url('GeistPixel-Line.ttf') format('truetype'),
+        url('GeistPixel-Line.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Pixel';
+    src: url('GeistPixel-Line.woff2') format('woff2'),
+        url('GeistPixel-Line.ttf') format('truetype'),
+        url('GeistPixel-Line.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Pixel Square';
+    src: url('GeistPixel-Square.woff2') format('woff2'),
+        url('GeistPixel-Square.ttf') format('truetype'),
+        url('GeistPixel-Square.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Pixel';
+    src: url('GeistPixel-Square.woff2') format('woff2'),
+        url('GeistPixel-Square.ttf') format('truetype'),
+        url('GeistPixel-Square.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Pixel Triangle';
+    src: url('GeistPixel-Triangle.woff2') format('woff2'),
+        url('GeistPixel-Triangle.ttf') format('truetype'),
+        url('GeistPixel-Triangle.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist Pixel';
+    src: url('GeistPixel-Triangle.woff2') format('woff2'),
+        url('GeistPixel-Triangle.ttf') format('truetype'),
+        url('GeistPixel-Triangle.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}

@@ -1,0 +1,52 @@
+name: Build Font Index
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'all.css'
+      - '**/stylesheet.css'
+      - '**/*.ttf'
+      - '**/*.otf'
+      - 'scripts/generate-index.mjs'
+      - 'scripts/render-catalog.mjs'
+      - '.github/workflows/build-font-index.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-font-index-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate index.json and index.html
+        run: node scripts/generate-index.mjs
+
+      - name: Commit and push updated artifacts
+        run: |
+          if ! git diff --quiet -- index.json index.html || [ -n "$(git ls-files --others --exclude-standard -- index.json index.html)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add index.json index.html
+            git commit -m "chore: update fonts index.json [skip ci]"
+            git push origin HEAD:${{ github.ref_name }}
+          else
+            echo "index.json and index.html are already up to date."
+          fi
