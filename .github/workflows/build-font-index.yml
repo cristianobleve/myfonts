@@ -37,6 +37,8 @@ jobs:
           node-version: '22'
 
       - name: Generate index.json and index.html
+        env:
+          CATALOG_PASSWORD: ${{ secrets.CATALOG_PASSWORD }}
         run: node scripts/generate-index.mjs
 
       - name: Commit and push updated artifacts

@@ -10,6 +10,7 @@ const SCRIPT_DIR = path.dirname(SCRIPT_FILE);
 const ROOT_DIR = path.resolve(SCRIPT_DIR, "..");
 const ALL_CSS_PATH = path.join(ROOT_DIR, "all.css");
 const CNAME_PATH = path.join(ROOT_DIR, "CNAME");
+const ENV_PATH = path.join(ROOT_DIR, ".env");
 const OUTPUT_PATH = path.join(ROOT_DIR, "index.json");
 const CATALOG_HTML_PATH = path.join(ROOT_DIR, "index.html");
 
@@ -704,6 +705,39 @@ export function inferCategory(familyName, isFixedPitch) {
   return "SANS_SERIF";
 }
 
+export function readCatalogPassword() {
+  if (typeof process.env.CATALOG_PASSWORD === "string" && process.env.CATALOG_PASSWORD.trim().length > 0) {
+    return process.env.CATALOG_PASSWORD.trim();
+  }
+  if (!fs.existsSync(ENV_PATH)) {
+    return null;
+  }
+  const rawEnv = fs.readFileSync(ENV_PATH, "utf8");
+  for (const rawLine of rawEnv.split(/\r?\n/)) {
+    const line = rawLine.trim();
+    if (!line || line.startsWith("#")) {
+      continue;
+    }
+    const eqIndex = line.indexOf("=");
+    if (eqIndex <= 0) {
+      continue;
+    }
+    const key = line.slice(0, eqIndex).trim();
+    if (key !== "CATALOG_PASSWORD") {
+      continue;
+    }
+    let val = line.slice(eqIndex + 1).trim();
+    if (
+      (val.startsWith('"') && val.endsWith('"')) ||
+      (val.startsWith("'") && val.endsWith("'"))
+    ) {
+      val = val.slice(1, -1);
+    }
+    return val.trim().length > 0 ? val.trim() : null;
+  }
+  return null;
+}
+
 function readPublicOrigin() {
   if (fs.existsSync(CNAME_PATH)) {
     const domain = fs.readFileSync(CNAME_PATH, "utf8").trim().toLowerCase();
@@ -770,7 +804,7 @@ function detectFolderLicense(cssFilePath, licenseCache) {
   return null;
 }
 
-export function buildIndexArtifacts() {
+export function buildIndexArtifacts(options = {}) {
   const publicOrigin = readPublicOrigin();
   const imports = parseAllCssImports(ALL_CSS_PATH);
   const fileCache = new Map();
@@ -1003,21 +1037,45 @@ export function buildIndexArtifacts() {
   const serialized = `${JSON.stringify(indexDocument, null, 2)}\n`;
   fs.writeFileSync(OUTPUT_PATH, serialized, "utf8");
 
-  const catalogHtml = renderCatalogHtml(indexDocument, stylesheetByFamily);
-  fs.writeFileSync(CATALOG_HTML_PATH, catalogHtml, "utf8");
+  const catalogPassword =
+    options.catalogPassword !== undefined ? options.catalogPassword : readCatalogPassword();
+
+  const existingEncrypted =
+    fs.existsSync(CATALOG_HTML_PATH) &&
+    fs.readFileSync(CATALOG_HTML_PATH, "utf8").includes('data-encrypted-catalog="1"');
+
+  let encrypted = false;
+  let preservedExistingHtml = false;
+
+  if (!catalogPassword && existingEncrypted && !options.allowUnprotect) {
+    // Prevent accidental exposure if CATALOG_PASSWORD is missing in CI or shell.
+    preservedExistingHtml = true;
+    encrypted = true;
+  } else {
+    const catalogHtml = renderCatalogHtml(indexDocument, stylesheetByFamily, catalogPassword);
+    fs.writeFileSync(CATALOG_HTML_PATH, catalogHtml, "utf8");
+    encrypted = Boolean(catalogPassword);
+  }
 
   const totalVariants = families.reduce((acc, fam) => acc + fam.files.length, 0);
   return {
     familiesCount: families.length,
     variantsCount: totalVariants,
     commit: contentCommit,
+    encrypted,
+    preservedExistingHtml,
     indexDocument,
   };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === SCRIPT_FILE) {
   const result = buildIndexArtifacts();
+  const modeLabel = result.preservedExistingHtml
+    ? "preserved existing AES-256-GCM index.html (set CATALOG_PASSWORD to update catalog HTML)"
+    : result.encrypted
+      ? "encrypted AES-256-GCM index.html"
+      : "public index.html";
   process.stdout.write(
-    `Generated index.json and index.html: ${result.familiesCount} families, ${result.variantsCount} font variants (commit ${result.commit}).\n`
+    `Generated index.json and ${modeLabel}: ${result.familiesCount} families, ${result.variantsCount} font variants (commit ${result.commit}).\n`
   );
 }
