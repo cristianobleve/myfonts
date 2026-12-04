@@ -2,7 +2,7 @@
   "schema": 1,
   "version": "1.2",
   "source": "cristianobleve/myfonts",
-  "commit": "0643dcf7cea53cef23699b6110c8218a4fc27517",
+  "commit": "2e82ca24570cefbf47d4976026401cb3600db348",
   "base_url": "https://fonts.cristianobleve.com/",
   "source_info": {
     "id": "cristianobleve/myfonts",
@@ -529,8 +529,8 @@
       "license_path": null,
       "license_file": {
         "path": "barlow/OFL.txt",
-        "size": 4378,
-        "sha256": "6f931351c6b4a1732c099c5261138dbdb37f26456ab933ab9a66ecda162e240c"
+        "size": 4471,
+        "sha256": "c29de481986098c42a346d6a81a90aaf47544f1e0930a471c80c1aa1fea425e1"
       },
       "sample_script": "Latn",
       "copyright": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)",
@@ -767,6 +767,249 @@
           "axes": [],
           "postscript": [
             "Barlow-BlackItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Cruyff Sans",
+      "source": "cristianobleve/myfonts",
+      "designer": "Ryan Williamson, Luke Charsley, Rodrigo Fuenzalida, Shaqa Bovand",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "© 2022 Electronic Arts Inc.",
+      "files": [
+        {
+          "path": "cruyffsans/CruyffSans-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/cruyffsans/CruyffSans-Light.ttf",
+          "size": 146148,
+          "sha256": "de63b22989eb41cea4639c291b29ef4ae01ae61857f2e9e8da4114ea1dfa38d8",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "CruyffSans-Light"
+          ]
+        },
+        {
+          "path": "cruyffsans/CruyffSans-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/cruyffsans/CruyffSans-Regular.ttf",
+          "size": 146216,
+          "sha256": "f8510713ede0a94852a3f1157e6e94e3a2b299c99948842f051e188970d5af18",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "CruyffSans-Regular"
+          ]
+        },
+        {
+          "path": "cruyffsans/CruyffSans-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/cruyffsans/CruyffSans-Medium.ttf",
+          "size": 145692,
+          "sha256": "56e953e0870d9d5c65b4c704b68e62402ff801132d69824c8d1017ec33d84489",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "CruyffSans-Medium"
+          ]
+        },
+        {
+          "path": "cruyffsans/CruyffSans-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/cruyffsans/CruyffSans-Bold.ttf",
+          "size": 145324,
+          "sha256": "d0f4a5f890c851950ba13eafa1c7df9b87bcaa354fbe9634a63e5eac27a0791f",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "CruyffSans-Bold"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Cruyff Sans Condensed",
+      "source": "cristianobleve/myfonts",
+      "designer": "Ryan Williamson, Luke Charsley, Rodrigo Fuenzalida, Shaqa Bovand",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "© 2022 Electronic Arts Inc.",
+      "files": [
+        {
+          "path": "cruyffsans/CruyffSansCondensed-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/cruyffsans/CruyffSansCondensed-Regular.ttf",
+          "size": 149344,
+          "sha256": "bafa0595590d211435a475b25e2ce93cc5c5c9deb4f0b92fee2c0bce13e427f9",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "CruyffSansCondensed-Regular"
+          ]
+        },
+        {
+          "path": "cruyffsans/CruyffSansCondensed-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/cruyffsans/CruyffSansCondensed-Medium.ttf",
+          "size": 149124,
+          "sha256": "a49b620d4511756a33a8ce64d3456994ccfb74837757f8c9aa846111ee4a9251",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "CruyffSansCondensed-Medium"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Cruyff Sans Expanded",
+      "source": "cristianobleve/myfonts",
+      "designer": "Ryan Williamson, Luke Charsley, Rodrigo Fuenzalida, Shaqa Bovand",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "© 2022 Electronic Arts Inc.",
+      "files": [
+        {
+          "path": "cruyffsans/CruyffSansExpanded-Heavy.ttf",
+          "url": "https://fonts.cristianobleve.com/cruyffsans/CruyffSansExpanded-Heavy.ttf",
+          "size": 145112,
+          "sha256": "8a11270536147cfaa6d1b98ff11495f292a65d8f7befd92eec0c85aa24aecff9",
+          "style": "normal",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "CruyffSansExpanded-Heavy"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Cruyff Sans Mono",
+      "source": "cristianobleve/myfonts",
+      "designer": "Ryan Williamson, Luke Charsley, Rodrigo Fuenzalida",
+      "categories": [
+        "MONOSPACE"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "© 2022 Electronic Arts Inc.",
+      "files": [
+        {
+          "path": "cruyffsans/CruyffSansMono-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/cruyffsans/CruyffSansMono-Light.ttf",
+          "size": 64500,
+          "sha256": "1346bd0c7ca4116f244e0b75ff51ee903bb3a6f6f8670227c5d9b8a4ff53c5da",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "CruyffSansMono-Light"
+          ]
+        },
+        {
+          "path": "cruyffsans/CruyffSansMono-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/cruyffsans/CruyffSansMono-Regular.ttf",
+          "size": 63944,
+          "sha256": "7bc440d506417445b09405a853cb0b6e18d8cfa381ca2f63226337025710afc1",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "CruyffSansMono-Regular"
+          ]
+        },
+        {
+          "path": "cruyffsans/CruyffSansMono-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/cruyffsans/CruyffSansMono-Medium.ttf",
+          "size": 63348,
+          "sha256": "06cdfbb90a20f24ae27e4772dd6f4f90d3d460ebc28c71bcecbe5bd26a2ce8fe",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "CruyffSansMono-Medium"
+          ]
+        },
+        {
+          "path": "cruyffsans/CruyffSansMono-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/cruyffsans/CruyffSansMono-Bold.ttf",
+          "size": 63032,
+          "sha256": "15c9f68f40b62bac344804a5110337bc9c1490a6cfbb33c1eef5fee90fe8b4d4",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "CruyffSansMono-Bold"
           ]
         }
       ]
