@@ -2,7 +2,7 @@
   "schema": 1,
   "version": "1.2",
   "source": "cristianobleve/myfonts",
-  "commit": "e9877ab025aadba8c64736dfb1d483b938982b08",
+  "commit": "4c897b374484f98169cf51b131121cf43a88b015",
   "base_url": "https://fonts.cristianobleve.com/",
   "source_info": {
     "id": "cristianobleve/myfonts",
@@ -504,6 +504,269 @@
           "axes": [],
           "postscript": [
             "AeonikFonoProTRIAL-Air"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Barlow",
+      "source": "cristianobleve/myfonts",
+      "designer": "Jeremy Tribby",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "barlow/OFL.txt",
+        "size": 4471,
+        "sha256": "c29de481986098c42a346d6a81a90aaf47544f1e0930a471c80c1aa1fea425e1"
+      },
+      "sample_script": "Latn",
+      "copyright": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)",
+      "files": [
+        {
+          "path": "barlow/Barlow-Thin.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-Thin.ttf",
+          "size": 96292,
+          "sha256": "547b19097809e17861a9c0a09ea41b6a98f4981c71688bf66041763080deba20",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-Thin"
+          ]
+        },
+        {
+          "path": "barlow/Barlow-ThinItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-ThinItalic.ttf",
+          "size": 101800,
+          "sha256": "3ebc2a4ec301bdc518814d181921761f2752ecdb624a13fe2b9d06db0e78c7df",
+          "style": "italic",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-ThinItalic"
+          ]
+        },
+        {
+          "path": "barlow/Barlow-ExtraLight.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-ExtraLight.ttf",
+          "size": 97076,
+          "sha256": "582514aa0a152cdeda980773b02372b1a662a3cd5db46ea279029f7d73079b7b",
+          "style": "normal",
+          "weight": 200,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-ExtraLight"
+          ]
+        },
+        {
+          "path": "barlow/Barlow-ExtraLightItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-ExtraLightItalic.ttf",
+          "size": 102512,
+          "sha256": "e2a302e84f3d6a2b048ccebdc44d463ff1e4a1f64e9a6ffc5f04af032b0bd75f",
+          "style": "italic",
+          "weight": 200,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-ExtraLightItalic"
+          ]
+        },
+        {
+          "path": "barlow/Barlow-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-Light.ttf",
+          "size": 97936,
+          "sha256": "c9e9410bad3b4efb1cffaa0edc4f31ac2365689edbc65aa2b7c48ed0aedd46a4",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-Light"
+          ]
+        },
+        {
+          "path": "barlow/Barlow-LightItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-LightItalic.ttf",
+          "size": 103536,
+          "sha256": "6577eafb9a847039d16cb8dbca9571fbd98429f988c67e4e5c46f5fa693b54ec",
+          "style": "italic",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-LightItalic"
+          ]
+        },
+        {
+          "path": "barlow/Barlow-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-Regular.ttf",
+          "size": 98812,
+          "sha256": "77fb1ac54d2ceb980e3ebdfa7a9d0f64e85a66e4fdfb7f914a7b0aa08fb33a5d",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-Regular"
+          ]
+        },
+        {
+          "path": "barlow/Barlow-Italic.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-Italic.ttf",
+          "size": 104252,
+          "sha256": "b4f6fcb952de98bb75f9754526213f4a8f5bf0878638e60730c8bc947f29ce2a",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-Italic"
+          ]
+        },
+        {
+          "path": "barlow/Barlow-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-Medium.ttf",
+          "size": 98244,
+          "sha256": "f1f57edb6604f544ff75805ce37fffcd05ae00c308b0a0e83d28da1faa902fe1",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-Medium"
+          ]
+        },
+        {
+          "path": "barlow/Barlow-MediumItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-MediumItalic.ttf",
+          "size": 103848,
+          "sha256": "0a5e8646d4b02495ef6f09df59ff65f3b8d456d46723807594a467df235787bd",
+          "style": "italic",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-MediumItalic"
+          ]
+        },
+        {
+          "path": "barlow/Barlow-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-SemiBold.ttf",
+          "size": 103016,
+          "sha256": "07ea3ff2743cf6716122a520c5e6f1aed0e75c079bc3b75e512fbf1a85caef9b",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-SemiBold"
+          ]
+        },
+        {
+          "path": "barlow/Barlow-SemiBoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-SemiBoldItalic.ttf",
+          "size": 106380,
+          "sha256": "aad663fc84b5bf01687d39d87acb22d36ab4b4f7167cf44aac36498a620099c9",
+          "style": "italic",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-SemiBoldItalic"
+          ]
+        },
+        {
+          "path": "barlow/Barlow-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-Bold.ttf",
+          "size": 102940,
+          "sha256": "984a0f81f4b34352fdf463d201091f9be8e5f6be66277779ddec6d3644d77ecf",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-Bold"
+          ]
+        },
+        {
+          "path": "barlow/Barlow-BoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-BoldItalic.ttf",
+          "size": 106540,
+          "sha256": "924426ca24b4b0606774f19ae152f0ebb3dd0314fa4153a60cc7bcbdadf53979",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-BoldItalic"
+          ]
+        },
+        {
+          "path": "barlow/Barlow-ExtraBold.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-ExtraBold.ttf",
+          "size": 104848,
+          "sha256": "3bbffb00f916dc17f3abfcc05533e9018d7b46b8b2271afd796e5f9e8586b706",
+          "style": "normal",
+          "weight": 800,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-ExtraBold"
+          ]
+        },
+        {
+          "path": "barlow/Barlow-ExtraBoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-ExtraBoldItalic.ttf",
+          "size": 107620,
+          "sha256": "e91147b70e37ffe430bd45c02bc5aa23deab95c93539ad599c5735a37319d732",
+          "style": "italic",
+          "weight": 800,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-ExtraBoldItalic"
+          ]
+        },
+        {
+          "path": "barlow/Barlow-Black.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-Black.ttf",
+          "size": 105888,
+          "sha256": "3cd28e18114e7f701b6117a282ccaa99ff3a867d855ec7138274ec6f15e05913",
+          "style": "normal",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-Black"
+          ]
+        },
+        {
+          "path": "barlow/Barlow-BlackItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/barlow/Barlow-BlackItalic.ttf",
+          "size": 109224,
+          "sha256": "cbca36a4ec89242c454070f2e068580d34c90a35436da535d43eeb133a10f542",
+          "style": "italic",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Barlow-BlackItalic"
           ]
         }
       ]
