@@ -2,7 +2,7 @@
   "schema": 1,
   "version": "1.2",
   "source": "cristianobleve/myfonts",
-  "commit": "2e82ca24570cefbf47d4976026401cb3600db348",
+  "commit": "1acb8287a90cefea616d9d670bec05119c26f037",
   "base_url": "https://fonts.cristianobleve.com/",
   "source_info": {
     "id": "cristianobleve/myfonts",
@@ -529,8 +529,8 @@
       "license_path": null,
       "license_file": {
         "path": "barlow/OFL.txt",
-        "size": 4471,
-        "sha256": "c29de481986098c42a346d6a81a90aaf47544f1e0930a471c80c1aa1fea425e1"
+        "size": 4378,
+        "sha256": "6f931351c6b4a1732c099c5261138dbdb37f26456ab933ab9a66ecda162e240c"
       },
       "sample_script": "Latn",
       "copyright": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)",
