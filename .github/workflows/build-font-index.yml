@@ -1,17 +1,6 @@
 name: Build Font Index
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - 'all.css'
-      - '**/stylesheet.css'
-      - '**/*.ttf'
-      - '**/*.otf'
-      - 'scripts/generate-index.mjs'
-      - 'scripts/render-catalog.mjs'
-      - '.github/workflows/build-font-index.yml'
   workflow_dispatch:
 
 permissions:
