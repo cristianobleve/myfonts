@@ -2,7 +2,7 @@
   "schema": 1,
   "version": "1.2",
   "source": "cristianobleve/myfonts",
-  "commit": "1acb8287a90cefea616d9d670bec05119c26f037",
+  "commit": "3c123362d14ec184342e6f7836964b5426a53a6e",
   "base_url": "https://fonts.cristianobleve.com/",
   "source_info": {
     "id": "cristianobleve/myfonts",
@@ -529,8 +529,8 @@
       "license_path": null,
       "license_file": {
         "path": "barlow/OFL.txt",
-        "size": 4378,
-        "sha256": "6f931351c6b4a1732c099c5261138dbdb37f26456ab933ab9a66ecda162e240c"
+        "size": 4471,
+        "sha256": "c29de481986098c42a346d6a81a90aaf47544f1e0930a471c80c1aa1fea425e1"
       },
       "sample_script": "Latn",
       "copyright": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)",
@@ -2644,6 +2644,57 @@
           "axes": [],
           "postscript": [
             "GoogleSansCode-ExtraBoldItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Instrument Serif",
+      "source": "cristianobleve/myfonts",
+      "designer": "Rodrigo Fuenzalida",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)",
+      "files": [
+        {
+          "path": "instrumentserif/InstrumentSerif-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentserif/InstrumentSerif-Regular.ttf",
+          "size": 73768,
+          "sha256": "81889c42f4928e3fbf549c49ec9fb2378d47e9c559f470a32751f1df19e7bbe4",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSerif-Regular"
+          ]
+        },
+        {
+          "path": "instrumentserif/InstrumentSerif-Italic.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentserif/InstrumentSerif-Italic.ttf",
+          "size": 75180,
+          "sha256": "40ee07b9453d7846cf0ae86ed1f8d4927c2c7d595ede695d74fde1bfa5d98228",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSerif-Italic"
           ]
         }
       ]
