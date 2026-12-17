@@ -1,0 +1,129 @@
+@font-face {
+    font-family: 'Onest';
+    src: url('Onest-ExtraLight.eot');
+    src: url('Onest-ExtraLight.eot?#iefix') format('embedded-opentype'),
+        url('Onest-ExtraLight.woff2') format('woff2'),
+        url('Onest-ExtraLight.woff') format('woff'),
+        url('Onest-ExtraLight.ttf') format('truetype'),
+        url('Onest-ExtraLight.svg#Onest-ExtraLight') format('svg');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Onest';
+    src: url('Onest-Thin.eot');
+    src: url('Onest-Thin.eot?#iefix') format('embedded-opentype'),
+        url('Onest-Thin.woff2') format('woff2'),
+        url('Onest-Thin.woff') format('woff'),
+        url('Onest-Thin.ttf') format('truetype'),
+        url('Onest-Thin.svg#Onest-Thin') format('svg');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Onest';
+    src: url('Onest-Light.eot');
+    src: url('Onest-Light.eot?#iefix') format('embedded-opentype'),
+        url('Onest-Light.woff2') format('woff2'),
+        url('Onest-Light.woff') format('woff'),
+        url('Onest-Light.ttf') format('truetype'),
+        url('Onest-Light.svg#Onest-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Onest';
+    src: url('Onest-Regular.eot');
+    src: url('Onest-Regular.eot?#iefix') format('embedded-opentype'),
+        url('Onest-Regular.woff2') format('woff2'),
+        url('Onest-Regular.woff') format('woff'),
+        url('Onest-Regular.ttf') format('truetype'),
+        url('Onest-Regular.svg#Onest-Regular') format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Onest';
+    src: url('Onest-VariableFont_wght.eot');
+    src: url('Onest-VariableFont_wght.eot?#iefix') format('embedded-opentype'),
+        url('Onest-VariableFont_wght.woff2') format('woff2'),
+        url('Onest-VariableFont_wght.woff') format('woff'),
+        url('Onest-VariableFont_wght.ttf') format('truetype'),
+        url('Onest-VariableFont_wght.svg#Onest-VariableFont_wght') format('svg');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Onest';
+    src: url('Onest-Medium.eot');
+    src: url('Onest-Medium.eot?#iefix') format('embedded-opentype'),
+        url('Onest-Medium.woff2') format('woff2'),
+        url('Onest-Medium.woff') format('woff'),
+        url('Onest-Medium.ttf') format('truetype'),
+        url('Onest-Medium.svg#Onest-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Onest';
+    src: url('Onest-SemiBold.eot');
+    src: url('Onest-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('Onest-SemiBold.woff2') format('woff2'),
+        url('Onest-SemiBold.woff') format('woff'),
+        url('Onest-SemiBold.ttf') format('truetype'),
+        url('Onest-SemiBold.svg#Onest-SemiBold') format('svg');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Onest';
+    src: url('Onest-Bold.eot');
+    src: url('Onest-Bold.eot?#iefix') format('embedded-opentype'),
+        url('Onest-Bold.woff2') format('woff2'),
+        url('Onest-Bold.woff') format('woff'),
+        url('Onest-Bold.ttf') format('truetype'),
+        url('Onest-Bold.svg#Onest-Bold') format('svg');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Onest';
+    src: url('Onest-ExtraBold.eot');
+    src: url('Onest-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('Onest-ExtraBold.woff2') format('woff2'),
+        url('Onest-ExtraBold.woff') format('woff'),
+        url('Onest-ExtraBold.ttf') format('truetype'),
+        url('Onest-ExtraBold.svg#Onest-ExtraBold') format('svg');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Onest';
+    src: url('Onest-Black.eot');
+    src: url('Onest-Black.eot?#iefix') format('embedded-opentype'),
+        url('Onest-Black.woff2') format('woff2'),
+        url('Onest-Black.woff') format('woff'),
+        url('Onest-Black.ttf') format('truetype'),
+        url('Onest-Black.svg#Onest-Black') format('svg');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}

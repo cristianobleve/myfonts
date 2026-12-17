@@ -2,7 +2,7 @@
   "schema": 1,
   "version": "1.2",
   "source": "cristianobleve/myfonts",
-  "commit": "7861585331e1c5950d5817c303db0740671bf4cf",
+  "commit": "502ab330c505438c0e600b783b8180a32e9cd8d5",
   "base_url": "https://fonts.cristianobleve.com/",
   "source_info": {
     "id": "cristianobleve/myfonts",
@@ -684,8 +684,8 @@
       "license_path": null,
       "license_file": {
         "path": "barlow/OFL.txt",
-        "size": 4378,
-        "sha256": "6f931351c6b4a1732c099c5261138dbdb37f26456ab933ab9a66ecda162e240c"
+        "size": 4471,
+        "sha256": "c29de481986098c42a346d6a81a90aaf47544f1e0930a471c80c1aa1fea425e1"
       },
       "sample_script": "Latn",
       "copyright": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)",
@@ -922,6 +922,48 @@
           "axes": [],
           "postscript": [
             "Barlow-BlackItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Bebas Neue",
+      "source": "cristianobleve/myfonts",
+      "designer": "Ryoichi Tsunekawa",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "bebasneue/OFL.txt",
+        "size": 4338,
+        "sha256": "a4abd8c9d302763b1e7435ffd9dd1187b0f16cdf9ba0591c3ba3f755c06c8f5e"
+      },
+      "sample_script": "Latn",
+      "copyright": "Copyright 2019 The Bebas Neue Project Authors (https://github.com/dharmatype/Bebas-Neue)",
+      "files": [
+        {
+          "path": "bebasneue/BebasNeue-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/bebasneue/BebasNeue-Regular.ttf",
+          "size": 57676,
+          "sha256": "830ea186acffc2316ed1a4e42319246ba3b46b04e33a211079249bf901193f04",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "BebasNeue-Regular"
           ]
         }
       ]
@@ -3792,6 +3834,235 @@
           "axes": [],
           "postscript": [
             "Matter-HeavyItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Onest",
+      "source": "cristianobleve/myfonts",
+      "designer": "Dmitri Voloshin, Andrey Kudryavtsev",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "onest/OFL.txt",
+        "size": 4338,
+        "sha256": "a4abd8c9d302763b1e7435ffd9dd1187b0f16cdf9ba0591c3ba3f755c06c8f5e"
+      },
+      "sample_script": "Latn",
+      "copyright": "Copyright 2021 The Onest Project Authors (https://github.com/simpals/onest)",
+      "files": [
+        {
+          "path": "onest/Onest-ExtraLight.ttf",
+          "url": "https://fonts.cristianobleve.com/onest/Onest-ExtraLight.ttf",
+          "size": 96568,
+          "sha256": "407cfed23e31db491d3d05636e67432eaa67f3dc12cbd1cfc7f4a104c1fe3d7b",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Onest-ExtraLight"
+          ]
+        },
+        {
+          "path": "onest/Onest-Thin.ttf",
+          "url": "https://fonts.cristianobleve.com/onest/Onest-Thin.ttf",
+          "size": 96400,
+          "sha256": "b1c66ceedb9e054436bf0ba75cb4bf1cf4ce6cc79c725bc7347e42354561afe7",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Onest-Thin"
+          ]
+        },
+        {
+          "path": "onest/Onest-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/onest/Onest-Light.ttf",
+          "size": 96544,
+          "sha256": "1581bd971bdfaa9ea3a83056842d9e64c13c62460737ed104258287536cc23d0",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Onest-Light"
+          ]
+        },
+        {
+          "path": "onest/Onest-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/onest/Onest-Regular.ttf",
+          "size": 96420,
+          "sha256": "f458233e46d263854831b6602ccb3d1d41c1b05bdf9ce1dbeabcafbd6967e5d3",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Onest-Regular"
+          ]
+        },
+        {
+          "path": "onest/Onest-VariableFont_wght.ttf",
+          "url": "https://fonts.cristianobleve.com/onest/Onest-VariableFont_wght.ttf",
+          "size": 188304,
+          "sha256": "f4381ce7cac5c5f6eeee560de554a8b45436d63d6467d1d7f812a82a3e50dc9b",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900
+            }
+          ],
+          "postscript": [
+            "Onest-Regular",
+            "Onest-Thin",
+            "Onest-ExtraLight",
+            "Onest-Light",
+            "Onest-Medium",
+            "Onest-SemiBold",
+            "Onest-Bold",
+            "Onest-ExtraBold",
+            "Onest-Black"
+          ],
+          "instances": [
+            {
+              "name": "Thin",
+              "coordinates": {
+                "wght": 100
+              }
+            },
+            {
+              "name": "ExtraLight",
+              "coordinates": {
+                "wght": 200
+              }
+            },
+            {
+              "name": "Light",
+              "coordinates": {
+                "wght": 300
+              }
+            },
+            {
+              "name": "Regular",
+              "coordinates": {
+                "wght": 400
+              }
+            },
+            {
+              "name": "Medium",
+              "coordinates": {
+                "wght": 500
+              }
+            },
+            {
+              "name": "SemiBold",
+              "coordinates": {
+                "wght": 600
+              }
+            },
+            {
+              "name": "Bold",
+              "coordinates": {
+                "wght": 700
+              }
+            },
+            {
+              "name": "ExtraBold",
+              "coordinates": {
+                "wght": 800
+              }
+            },
+            {
+              "name": "Black",
+              "coordinates": {
+                "wght": 900
+              }
+            }
+          ]
+        },
+        {
+          "path": "onest/Onest-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/onest/Onest-Medium.ttf",
+          "size": 96644,
+          "sha256": "7f4df8b6c91aa53bf5ccea5616e211327dce372f038f437be9da6fb1c820bbd1",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Onest-Medium"
+          ]
+        },
+        {
+          "path": "onest/Onest-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/onest/Onest-SemiBold.ttf",
+          "size": 96652,
+          "sha256": "98d4fee310b653cd82d56422a9a485ba497aa19d18c6e46c9371bc31d822c248",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Onest-SemiBold"
+          ]
+        },
+        {
+          "path": "onest/Onest-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/onest/Onest-Bold.ttf",
+          "size": 96628,
+          "sha256": "0cdd13c9a77421d88993abefc20eb90a6f9bee6d8df76480bccbd3571ad5dd59",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Onest-Bold"
+          ]
+        },
+        {
+          "path": "onest/Onest-ExtraBold.ttf",
+          "url": "https://fonts.cristianobleve.com/onest/Onest-ExtraBold.ttf",
+          "size": 96488,
+          "sha256": "ebd5f96376fd79ec5df39597fffb1a8feec706dafc238364baa179d6da4ba5a9",
+          "style": "normal",
+          "weight": 800,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Onest-ExtraBold"
+          ]
+        },
+        {
+          "path": "onest/Onest-Black.ttf",
+          "url": "https://fonts.cristianobleve.com/onest/Onest-Black.ttf",
+          "size": 96092,
+          "sha256": "3c0f684b911469fe47138d099740f497f26408911d4d5b8f46dd598670c983da",
+          "style": "normal",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Onest-Black"
           ]
         }
       ]

@@ -5,6 +5,7 @@
 
 # Local Font Manager Web UI
 .explorer/
+.impeccable/
 start-explorer.bat
 start-silent.vbs
 status-explorer.bat
