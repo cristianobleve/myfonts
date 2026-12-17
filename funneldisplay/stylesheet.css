@@ -1,0 +1,53 @@
+@font-face {
+    font-family: 'Funnel Display';
+    src: url('FunnelDisplay-Light.woff2') format('woff2'),
+        url('FunnelDisplay-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Funnel Display';
+    src: url('FunnelDisplay-Regular.woff2') format('woff2'),
+        url('FunnelDisplay-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Funnel Display';
+    src: url('FunnelDisplay-Medium.woff2') format('woff2'),
+        url('FunnelDisplay-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Funnel Display';
+    src: url('FunnelDisplay-SemiBold.woff2') format('woff2'),
+        url('FunnelDisplay-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Funnel Display';
+    src: url('FunnelDisplay-Bold.woff2') format('woff2'),
+        url('FunnelDisplay-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Funnel Display';
+    src: url('FunnelDisplay-ExtraBold.woff2') format('woff2'),
+        url('FunnelDisplay-ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}

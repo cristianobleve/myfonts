@@ -13,6 +13,10 @@
 @import url('cruyffsans/stylesheet.css');
 @import url('instrumentserif/stylesheet.css');
 @import url('instrumentsans/stylesheet.css');
+@import url('manrope/stylesheet.css');
+@import url('funneldisplay/stylesheet.css');
+@import url('hostgrotesk/stylesheet.css');
+@import url('akt/stylesheet.css');
 
 /*
   TO IMPORT ALL CSS FONTS FILES, USE: {base_url}/all.css

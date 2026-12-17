@@ -2,7 +2,7 @@
   "schema": 1,
   "version": "1.2",
   "source": "cristianobleve/myfonts",
-  "commit": "08c033c8847f0a642ef535a8e8a84f97066e8a3f",
+  "commit": "f581bc9a46794b4a19ced60d96a391e6b8e9f383",
   "base_url": "https://fonts.cristianobleve.com/",
   "source_info": {
     "id": "cristianobleve/myfonts",
@@ -504,6 +504,161 @@
           "axes": [],
           "postscript": [
             "AeonikFonoProTRIAL-Air"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Akt",
+      "source": "cristianobleve/myfonts",
+      "designer": "Dmitry Grenev",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright 2024 The Akt Project Authors (https://github.com/dimgrenev/akt)",
+      "files": [
+        {
+          "path": "akt/Akt-ExtraLight.ttf",
+          "url": "https://fonts.cristianobleve.com/akt/Akt-ExtraLight.ttf",
+          "size": 221136,
+          "sha256": "43cd65848108edb8ca9608ef58ff325a0f7a67634172bf4fc3ae00aab718e4c7",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Akt-ExtraLight"
+          ]
+        },
+        {
+          "path": "akt/Akt-Thin.ttf",
+          "url": "https://fonts.cristianobleve.com/akt/Akt-Thin.ttf",
+          "size": 221192,
+          "sha256": "3c684ff0a8b050883d2018e25d4334fc407db177d12bc3db85aa9d9c59609560",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Akt-Thin"
+          ]
+        },
+        {
+          "path": "akt/Akt-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/akt/Akt-Light.ttf",
+          "size": 220948,
+          "sha256": "6fff19547e6b9d51379ddd9b9deeb7e81831c069fd7fa1b71be22941dfe5d6e5",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Akt-Light"
+          ]
+        },
+        {
+          "path": "akt/Akt-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/akt/Akt-Regular.ttf",
+          "size": 220712,
+          "sha256": "0ec91528b787eb5a6b531cb7a8ab2bfedfd33c192e47fcfb0c339d273f21b0a7",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Akt-Regular"
+          ]
+        },
+        {
+          "path": "akt/Akt-Regular_1.ttf",
+          "url": "https://fonts.cristianobleve.com/akt/Akt-Regular_1.ttf",
+          "size": 220712,
+          "sha256": "0ec91528b787eb5a6b531cb7a8ab2bfedfd33c192e47fcfb0c339d273f21b0a7",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Akt-Regular"
+          ]
+        },
+        {
+          "path": "akt/Akt-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/akt/Akt-Medium.ttf",
+          "size": 220776,
+          "sha256": "a429448c8484f9fcfbc3ecea07beff173536673b042a3c113fcb32714e63c8f9",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Akt-Medium"
+          ]
+        },
+        {
+          "path": "akt/Akt-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/akt/Akt-SemiBold.ttf",
+          "size": 220744,
+          "sha256": "ad8b5b9bd8982daeba8bbf43c760b4bfe4a6be23b86ed05892e401b6f81e9af4",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Akt-SemiBold"
+          ]
+        },
+        {
+          "path": "akt/Akt-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/akt/Akt-Bold.ttf",
+          "size": 220524,
+          "sha256": "7042a871bbef55f41b0641683a490742a44fff67d7274df748d047a3f365dd0d",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Akt-Bold"
+          ]
+        },
+        {
+          "path": "akt/Akt-ExtraBold.ttf",
+          "url": "https://fonts.cristianobleve.com/akt/Akt-ExtraBold.ttf",
+          "size": 220568,
+          "sha256": "96484492122cec73166e27f3dc3b4e7315a7d3f13c72f8c78884f2219ced568d",
+          "style": "normal",
+          "weight": 800,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Akt-ExtraBold"
+          ]
+        },
+        {
+          "path": "akt/Akt-Black.ttf",
+          "url": "https://fonts.cristianobleve.com/akt/Akt-Black.ttf",
+          "size": 220400,
+          "sha256": "e866490e67549b0db688b3a0b79bcef581a626df97ca000144c93d22dc96a76b",
+          "style": "normal",
+          "weight": 900,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Akt-Black"
           ]
         }
       ]
@@ -1243,6 +1398,109 @@
           "axes": [],
           "postscript": [
             "Figtree-BlackItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Funnel Display",
+      "source": "cristianobleve/myfonts",
+      "designer": "NORD ID, Kristian Moeller",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright 2023 The Funnel Project Authors (https://github.com/Dicotype/Funnel)",
+      "files": [
+        {
+          "path": "funneldisplay/FunnelDisplay-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/funneldisplay/FunnelDisplay-Light.ttf",
+          "size": 38280,
+          "sha256": "62d94894eee93d152c08337244be55862c9bdce5e20df1becc38ee621d990816",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "FunnelDisplay-Light"
+          ]
+        },
+        {
+          "path": "funneldisplay/FunnelDisplay-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/funneldisplay/FunnelDisplay-Regular.ttf",
+          "size": 38156,
+          "sha256": "31e3cc41db18a56bd87e9db433d22e8084fabfdeb583f3910689a9fb01a2de3d",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "FunnelDisplay-Regular"
+          ]
+        },
+        {
+          "path": "funneldisplay/FunnelDisplay-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/funneldisplay/FunnelDisplay-Medium.ttf",
+          "size": 38256,
+          "sha256": "6a61ab00d996e9d1f026f3635c5c1704a25d2b082c800846a5918f19409936cd",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "FunnelDisplay-Medium"
+          ]
+        },
+        {
+          "path": "funneldisplay/FunnelDisplay-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/funneldisplay/FunnelDisplay-SemiBold.ttf",
+          "size": 38276,
+          "sha256": "5d170c7235cd7670a44af971acaddeb747f80c106bbf06d7c4a2f51546cefe9b",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "FunnelDisplay-SemiBold"
+          ]
+        },
+        {
+          "path": "funneldisplay/FunnelDisplay-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/funneldisplay/FunnelDisplay-Bold.ttf",
+          "size": 38076,
+          "sha256": "aefd7fc603b5cd52e310166314bd0e604b94936b5ba7e8dab1e3411119565131",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "FunnelDisplay-Bold"
+          ]
+        },
+        {
+          "path": "funneldisplay/FunnelDisplay-ExtraBold.ttf",
+          "url": "https://fonts.cristianobleve.com/funneldisplay/FunnelDisplay-ExtraBold.ttf",
+          "size": 38272,
+          "sha256": "b31f10a6431cf3399afe49be7924c468a61632add971084df52f36ec38d5e6c4",
+          "style": "normal",
+          "weight": 800,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "FunnelDisplay-ExtraBold"
           ]
         }
       ]
@@ -2649,6 +2907,213 @@
       ]
     },
     {
+      "family": "Host Grotesk",
+      "source": "cristianobleve/myfonts",
+      "designer": "Doğukan Karapınar",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright 2023 The Host Grotesk Project Authors (https://github.com/Element-Type/HostGrotesk)",
+      "files": [
+        {
+          "path": "hostgrotesk/HostGrotesk-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/hostgrotesk/HostGrotesk-Light.ttf",
+          "size": 64612,
+          "sha256": "135796ad16bd1e9a299bd945b3ba51f8aa35536f42248eb1a7299cb0f09bc7f9",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "HostGrotesk-Light"
+          ]
+        },
+        {
+          "path": "hostgrotesk/HostGrotesk-Light_1.ttf",
+          "url": "https://fonts.cristianobleve.com/hostgrotesk/HostGrotesk-Light_1.ttf",
+          "size": 64632,
+          "sha256": "8c20c9c9dfdacc32f0c5c7d7daf8fbc5be3480b316fd8f5b1412f708e3684737",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "HostGrotesk-Light"
+          ]
+        },
+        {
+          "path": "hostgrotesk/HostGrotesk-LightItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/hostgrotesk/HostGrotesk-LightItalic.ttf",
+          "size": 65552,
+          "sha256": "189fe64ea09d3906a09cb15112005c65cbb840fcf614fa2fa95b257f137111f5",
+          "style": "italic",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "HostGrotesk-LightItalic"
+          ]
+        },
+        {
+          "path": "hostgrotesk/HostGrotesk-LightItalic_1.ttf",
+          "url": "https://fonts.cristianobleve.com/hostgrotesk/HostGrotesk-LightItalic_1.ttf",
+          "size": 65564,
+          "sha256": "80a611670117ced51e266bb74960a68f27f37ed631eafd25971fe72b122be2c1",
+          "style": "italic",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "HostGrotesk-LightItalic"
+          ]
+        },
+        {
+          "path": "hostgrotesk/HostGrotesk-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/hostgrotesk/HostGrotesk-Regular.ttf",
+          "size": 64480,
+          "sha256": "54ebcf35cabc6b8453e276a2bd39e17601473abb904ba04dd4f52b28b050a759",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "HostGrotesk-Regular"
+          ]
+        },
+        {
+          "path": "hostgrotesk/HostGrotesk-Italic.ttf",
+          "url": "https://fonts.cristianobleve.com/hostgrotesk/HostGrotesk-Italic.ttf",
+          "size": 65392,
+          "sha256": "8df68b2bafdeb4747b91be7bf5bf964f0d42e6f6803cf67e88dd7ff3021c9a06",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "HostGrotesk-Italic"
+          ]
+        },
+        {
+          "path": "hostgrotesk/HostGrotesk-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/hostgrotesk/HostGrotesk-Medium.ttf",
+          "size": 64572,
+          "sha256": "05a5d12fb62d5fd383d24db2cbc4f251773af2424da7566f2051afc8b2431911",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "HostGrotesk-Medium"
+          ]
+        },
+        {
+          "path": "hostgrotesk/HostGrotesk-MediumItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/hostgrotesk/HostGrotesk-MediumItalic.ttf",
+          "size": 65588,
+          "sha256": "02b70b44b6d2c67fb6787920ff9c892d698f31b338fbf92092384971ff2c399d",
+          "style": "italic",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "HostGrotesk-MediumItalic"
+          ]
+        },
+        {
+          "path": "hostgrotesk/HostGrotesk-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/hostgrotesk/HostGrotesk-SemiBold.ttf",
+          "size": 64584,
+          "sha256": "2281d2ddb505cce6b28750aa83138be433a5a2815e2fa52971b3f7044ecdc437",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "HostGrotesk-SemiBold"
+          ]
+        },
+        {
+          "path": "hostgrotesk/HostGrotesk-SemiBoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/hostgrotesk/HostGrotesk-SemiBoldItalic.ttf",
+          "size": 65640,
+          "sha256": "3e5c8c8208a55bac335438939f5e7d7c047fc9818ec1bc95bc95da5941958c1d",
+          "style": "italic",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "HostGrotesk-SemiBoldItalic"
+          ]
+        },
+        {
+          "path": "hostgrotesk/HostGrotesk-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/hostgrotesk/HostGrotesk-Bold.ttf",
+          "size": 64400,
+          "sha256": "de21a40d4560e029bb487ee6824f1def2b9100ee8b4e14263d864e704645681f",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "HostGrotesk-Bold"
+          ]
+        },
+        {
+          "path": "hostgrotesk/HostGrotesk-BoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/hostgrotesk/HostGrotesk-BoldItalic.ttf",
+          "size": 65456,
+          "sha256": "6d9f85abfcb90b4586d685fbf2e0cb98e642be023246fd3c1a388d8ebdf9a0e4",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "HostGrotesk-BoldItalic"
+          ]
+        },
+        {
+          "path": "hostgrotesk/HostGrotesk-ExtraBold.ttf",
+          "url": "https://fonts.cristianobleve.com/hostgrotesk/HostGrotesk-ExtraBold.ttf",
+          "size": 64596,
+          "sha256": "bfef3fed58032d4603a9059cf8df470b67cbc65320bc3eec8d906e5fa48c3527",
+          "style": "normal",
+          "weight": 800,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "HostGrotesk-ExtraBold"
+          ]
+        },
+        {
+          "path": "hostgrotesk/HostGrotesk-ExtraBoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/hostgrotesk/HostGrotesk-ExtraBoldItalic.ttf",
+          "size": 65664,
+          "sha256": "494e20588230a81a4b8c430fefd0b48d9eb0b11fd6dcea94275c613aacb600f8",
+          "style": "italic",
+          "weight": 800,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "HostGrotesk-ExtraBoldItalic"
+          ]
+        }
+      ]
+    },
+    {
       "family": "Instrument Sans",
       "source": "cristianobleve/myfonts",
       "designer": "Rodrigo Fuenzalida",
@@ -3030,6 +3495,122 @@
           "axes": [],
           "postscript": [
             "InstrumentSerif-Italic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Manrope",
+      "source": "cristianobleve/myfonts",
+      "designer": "Mikhail Sharanda",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)",
+      "files": [
+        {
+          "path": "manrope/Manrope-ExtraLight.ttf",
+          "url": "https://fonts.cristianobleve.com/manrope/Manrope-ExtraLight.ttf",
+          "size": 116208,
+          "sha256": "a5e72b6f50113220bfe435b662e1f056a919d80094b09475132b847af5d57ede",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Manrope-ExtraLight"
+          ]
+        },
+        {
+          "path": "manrope/Manrope-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/manrope/Manrope-Light.ttf",
+          "size": 116236,
+          "sha256": "dd448a71e1a6bb35c02d8d05b76fb2f1a341e2694666fc40ac0f0aa6dbb4f6fb",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Manrope-Light"
+          ]
+        },
+        {
+          "path": "manrope/Manrope-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/manrope/Manrope-Regular.ttf",
+          "size": 116180,
+          "sha256": "0fc3bf9d7d538cd8bc5a7934b00b80dadf1782be7fe274c27daf06e8c9ab04d6",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Manrope-Regular"
+          ]
+        },
+        {
+          "path": "manrope/Manrope-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/manrope/Manrope-Medium.ttf",
+          "size": 116332,
+          "sha256": "fb78aad6eb3b8466389a2ad692f8e196bbf299de885417f132331ec17fe4fbdc",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Manrope-Medium"
+          ]
+        },
+        {
+          "path": "manrope/Manrope-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/manrope/Manrope-SemiBold.ttf",
+          "size": 116392,
+          "sha256": "efc1999547a1da5118c084452e82a3b40c8249ae2aeb31a17943515612b2dbf9",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Manrope-SemiBold"
+          ]
+        },
+        {
+          "path": "manrope/Manrope-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/manrope/Manrope-Bold.ttf",
+          "size": 116144,
+          "sha256": "a93529900c466b7d2fc59a962eaa430ebc85f6327c101a530511659877154ff4",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Manrope-Bold"
+          ]
+        },
+        {
+          "path": "manrope/Manrope-ExtraBold.ttf",
+          "url": "https://fonts.cristianobleve.com/manrope/Manrope-ExtraBold.ttf",
+          "size": 117044,
+          "sha256": "26573c8b7d01ef8ce371dddaabf3615d7a5db8d6a70fa8ee1cb688f5195c10d2",
+          "style": "normal",
+          "weight": 800,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "Manrope-ExtraBold"
           ]
         }
       ]
