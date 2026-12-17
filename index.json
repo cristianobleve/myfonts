@@ -2,7 +2,7 @@
   "schema": 1,
   "version": "1.2",
   "source": "cristianobleve/myfonts",
-  "commit": "bbc227451b3857fb4b4609b3b62197580cd804ba",
+  "commit": "08c033c8847f0a642ef535a8e8a84f97066e8a3f",
   "base_url": "https://fonts.cristianobleve.com/",
   "source_info": {
     "id": "cristianobleve/myfonts",
@@ -529,8 +529,8 @@
       "license_path": null,
       "license_file": {
         "path": "barlow/OFL.txt",
-        "size": 4378,
-        "sha256": "6f931351c6b4a1732c099c5261138dbdb37f26456ab933ab9a66ecda162e240c"
+        "size": 4471,
+        "sha256": "c29de481986098c42a346d6a81a90aaf47544f1e0930a471c80c1aa1fea425e1"
       },
       "sample_script": "Latn",
       "copyright": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)",
@@ -2644,6 +2644,341 @@
           "axes": [],
           "postscript": [
             "GoogleSansCode-ExtraBoldItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Instrument Sans",
+      "source": "cristianobleve/myfonts",
+      "designer": "Rodrigo Fuenzalida",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)",
+      "files": [
+        {
+          "path": "instrumentsans/InstrumentSans-Italic.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSans-Italic.ttf",
+          "size": 74440,
+          "sha256": "fa931a27ceee5da511643cc0bd04c4d3d60cf3bea2956cfe7a11611bb6f21b18",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSans-Italic"
+          ]
+        },
+        {
+          "path": "instrumentsans/InstrumentSans-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSans-Medium.ttf",
+          "size": 72952,
+          "sha256": "d41bae6cdaf20b9617574a48029ae705c5424668c070b17e9a1c0c73e7694436",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSans-Medium"
+          ]
+        },
+        {
+          "path": "instrumentsans/InstrumentSans-MediumItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSans-MediumItalic.ttf",
+          "size": 74696,
+          "sha256": "607307a355be6549b3cbda8f87c9fb1269d9d060a8ac2484e7f11133a5866dd0",
+          "style": "italic",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSans-MediumItalic"
+          ]
+        },
+        {
+          "path": "instrumentsans/InstrumentSans-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSans-SemiBold.ttf",
+          "size": 72972,
+          "sha256": "7466b43fb1e930f6a4dc35cc9b9e0f1f5b6486b78e6135d7a9afa6c4693460a8",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSans-SemiBold"
+          ]
+        },
+        {
+          "path": "instrumentsans/InstrumentSans-SemiBoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSans-SemiBoldItalic.ttf",
+          "size": 74700,
+          "sha256": "1fc5978e138d70631d868da7ea0a91e87860be5de0ab49cedc6fa4c0ab427af0",
+          "style": "italic",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSans-SemiBoldItalic"
+          ]
+        },
+        {
+          "path": "instrumentsans/InstrumentSans-BoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSans-BoldItalic.ttf",
+          "size": 74512,
+          "sha256": "ed5226613c1d0b18879954fad0d214eed94252320c3912dc2c11b59ee9c00f09",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSans-BoldItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Instrument Sans Condensed",
+      "source": "cristianobleve/myfonts",
+      "designer": "Rodrigo Fuenzalida",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)",
+      "files": [
+        {
+          "path": "instrumentsans/InstrumentSansCondensed-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSansCondensed-Regular.ttf",
+          "size": 72860,
+          "sha256": "8590fd0f9ff504b612218a3073db4c1887631c940ecdd66d23140b1607da7783",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSansCondensed-Regular"
+          ]
+        },
+        {
+          "path": "instrumentsans/InstrumentSansCondensed-Italic.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSansCondensed-Italic.ttf",
+          "size": 74596,
+          "sha256": "edcc1cbbca8c461b2aff86a02faf498aea9b5658f514dd4c302b1a015de0e74e",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSansCondensed-Italic"
+          ]
+        },
+        {
+          "path": "instrumentsans/InstrumentSansCondensed-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSansCondensed-Medium.ttf",
+          "size": 72940,
+          "sha256": "1658b73c099d369529f627f775e95d764551d7405162dad9f475d74003255ece",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSansCondensed-Medium"
+          ]
+        },
+        {
+          "path": "instrumentsans/InstrumentSansCondensed-MediumItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSansCondensed-MediumItalic.ttf",
+          "size": 74752,
+          "sha256": "ccde81947ec03a0f261a4989ea455830f32df4f16dac15ee555dcd0fd3ccf3c2",
+          "style": "italic",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSansCondensed-MediumItalic"
+          ]
+        },
+        {
+          "path": "instrumentsans/InstrumentSansCondensed-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSansCondensed-SemiBold.ttf",
+          "size": 72980,
+          "sha256": "6b891c9b552147f7f899baacee5abd02ea5f6f62b0d8e017c54a05a060e53fde",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSansCondensed-SemiBold"
+          ]
+        },
+        {
+          "path": "instrumentsans/InstrumentSansCondensed-SemiBoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSansCondensed-SemiBoldItalic.ttf",
+          "size": 74780,
+          "sha256": "199dba6a2be796e529e83e80a332b068641c7a2ba14b1c2ff163878078baedae",
+          "style": "italic",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSansCondensed-SemiBoldItalic"
+          ]
+        },
+        {
+          "path": "instrumentsans/InstrumentSansCondensed-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSansCondensed-Bold.ttf",
+          "size": 72884,
+          "sha256": "494b6f4f25086999a07322e6aa58ee7e2fecd65110bab61fea783dfbae78a6f8",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSansCondensed-Bold"
+          ]
+        },
+        {
+          "path": "instrumentsans/InstrumentSansCondensed-BoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSansCondensed-BoldItalic.ttf",
+          "size": 74716,
+          "sha256": "f6689d4096f59a33e84aec0978445841a53b230d0db4f5a594b67512cc324587",
+          "style": "italic",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSansCondensed-BoldItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Instrument Sans SemiCondensed",
+      "source": "cristianobleve/myfonts",
+      "designer": "Rodrigo Fuenzalida",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": null,
+      "sample_script": "Latn",
+      "copyright": "Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)",
+      "files": [
+        {
+          "path": "instrumentsans/InstrumentSansSemiCondensed-Italic.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSansSemiCondensed-Italic.ttf",
+          "size": 74736,
+          "sha256": "cead3abe2421b10fcd0d6a543cc3f7da67faa14248a7274a0909acb0630798e9",
+          "style": "italic",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSansSemiCondensed-Italic"
+          ]
+        },
+        {
+          "path": "instrumentsans/InstrumentSansSemiCondensed-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSansSemiCondensed-Medium.ttf",
+          "size": 73140,
+          "sha256": "6b143b40a9d32ed87333d28d00be2817fc462583ea42ea3243beaea42f5849c7",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSansSemiCondensed-Medium"
+          ]
+        },
+        {
+          "path": "instrumentsans/InstrumentSansSemiCondensed-MediumItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSansSemiCondensed-MediumItalic.ttf",
+          "size": 74884,
+          "sha256": "e392a5515585f2fc071a41668ec18dbe6b3f5478f0945149a76ce8d49bbbfccf",
+          "style": "italic",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSansSemiCondensed-MediumItalic"
+          ]
+        },
+        {
+          "path": "instrumentsans/InstrumentSansSemiCondensed-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSansSemiCondensed-SemiBold.ttf",
+          "size": 73164,
+          "sha256": "5c3cac2016dbb1d7908027b47abd548c4247caf51184e186d1592dae405e03b7",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSansSemiCondensed-SemiBold"
+          ]
+        },
+        {
+          "path": "instrumentsans/InstrumentSansSemiCondensed-SemiBoldItalic.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSansSemiCondensed-SemiBoldItalic.ttf",
+          "size": 74880,
+          "sha256": "f1aa76b98c60fe55b9af3d45a43c47cfb9ba4710a205c286a460281ac1415290",
+          "style": "italic",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSansSemiCondensed-SemiBoldItalic"
+          ]
+        },
+        {
+          "path": "instrumentsans/InstrumentSansSemiCondensed-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/instrumentsans/InstrumentSansSemiCondensed-Bold.ttf",
+          "size": 73088,
+          "sha256": "027429494eb2239bae049db735520be2589416d521898b19f4ce02d83454e2fd",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "InstrumentSansSemiCondensed-Bold"
           ]
         }
       ]
