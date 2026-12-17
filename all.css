@@ -19,6 +19,10 @@
 @import url('akt/stylesheet.css');
 @import url('bebasneue/stylesheet.css');
 @import url('onest/stylesheet.css');
+@import url('bbhbogle/stylesheet.css');
+@import url('stacksansheadline/stylesheet.css');
+@import url('stacksansnotch/stylesheet.css');
+@import url('stacksanstext/stylesheet.css');
 
 /*
   TO IMPORT ALL CSS FONTS FILES, USE: {base_url}/all.css

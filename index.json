@@ -2,7 +2,7 @@
   "schema": 1,
   "version": "1.2",
   "source": "cristianobleve/myfonts",
-  "commit": "502ab330c505438c0e600b783b8180a32e9cd8d5",
+  "commit": "334199ba2ffe0cd06d985df681f593c9a585e6a4",
   "base_url": "https://fonts.cristianobleve.com/",
   "source_info": {
     "id": "cristianobleve/myfonts",
@@ -922,6 +922,48 @@
           "axes": [],
           "postscript": [
             "Barlow-BlackItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "BBH Bogle",
+      "source": "cristianobleve/myfonts",
+      "designer": "Studio Drama",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "bbhbogle/OFL.txt",
+        "size": 4490,
+        "sha256": "37c522d5d5a18754b498cc22e112e9dcb983d2c0237bea46f32db5834074418c"
+      },
+      "sample_script": "Latn",
+      "copyright": "Copyright 2025 The BBH Project Authors (https://github.com/Studio-DRAMA/BBH)",
+      "files": [
+        {
+          "path": "bbhbogle/BBHBogle-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/bbhbogle/BBHBogle-Regular.ttf",
+          "size": 15656,
+          "sha256": "27f50681307564a717bb23fbaf74e3e3ed177c7ab56269d707854ecc68f1696f",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "BBHBogle-Regular"
           ]
         }
       ]
@@ -4694,6 +4736,513 @@
           "axes": [],
           "postscript": [
             "SpaceMono-BoldItalic"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Stack Sans Headline",
+      "source": "cristianobleve/myfonts",
+      "designer": "Koto, Dylan Young",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "stacksansheadline/OFL.txt",
+        "size": 4490,
+        "sha256": "37c522d5d5a18754b498cc22e112e9dcb983d2c0237bea46f32db5834074418c"
+      },
+      "sample_script": "Latn",
+      "copyright": "Copyright 2025 The Stack Sans Project Authors (https://github.com/DylanYoungKoto/Stack-Sans)",
+      "files": [
+        {
+          "path": "stacksansheadline/StackSansHeadline-ExtraLight.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksansheadline/StackSansHeadline-ExtraLight.ttf",
+          "size": 78180,
+          "sha256": "6d06b321e436916198baa90cdb426cd359799641e5949881d073b15cb398a9e2",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansHeadline-ExtraLight"
+          ]
+        },
+        {
+          "path": "stacksansheadline/StackSansHeadline-VariableFont_wght.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksansheadline/StackSansHeadline-VariableFont_wght.ttf",
+          "size": 125588,
+          "sha256": "de01e0a19d8673785b47348a5d3d5dc4df7cb62f2996af66842a949bfa257895",
+          "style": "normal",
+          "weight": 200,
+          "width": 100,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 200,
+              "max": 700
+            }
+          ],
+          "postscript": [
+            "StackSansHeadline-ExtraLight",
+            "StackSansHeadline-Light",
+            "StackSansHeadline-Regular",
+            "StackSansHeadline-Medium",
+            "StackSansHeadline-SemiBold",
+            "StackSansHeadline-Bold"
+          ],
+          "instances": [
+            {
+              "name": "ExtraLight",
+              "coordinates": {
+                "wght": 200
+              }
+            },
+            {
+              "name": "Light",
+              "coordinates": {
+                "wght": 300
+              }
+            },
+            {
+              "name": "Regular",
+              "coordinates": {
+                "wght": 400
+              }
+            },
+            {
+              "name": "Medium",
+              "coordinates": {
+                "wght": 500
+              }
+            },
+            {
+              "name": "SemiBold",
+              "coordinates": {
+                "wght": 600
+              }
+            },
+            {
+              "name": "Bold",
+              "coordinates": {
+                "wght": 700
+              }
+            }
+          ]
+        },
+        {
+          "path": "stacksansheadline/StackSansHeadline-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksansheadline/StackSansHeadline-Light.ttf",
+          "size": 78348,
+          "sha256": "faf6a1b9e21649d7ef19d4d3f074413bbf032415820a16aaff824d1cf60ec6a6",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansHeadline-Light"
+          ]
+        },
+        {
+          "path": "stacksansheadline/StackSansHeadline-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksansheadline/StackSansHeadline-Regular.ttf",
+          "size": 78300,
+          "sha256": "7238b6b7f7bc8f4027383d36dc6eabac671877302116d1a318524ff97b09a466",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansHeadline-Regular"
+          ]
+        },
+        {
+          "path": "stacksansheadline/StackSansHeadline-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksansheadline/StackSansHeadline-Medium.ttf",
+          "size": 78220,
+          "sha256": "4f5b8e6e3eedc67a7ba3e7ac2acd52d5ce08aa0ec54d930af356b9f8291d3010",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansHeadline-Medium"
+          ]
+        },
+        {
+          "path": "stacksansheadline/StackSansHeadline-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksansheadline/StackSansHeadline-SemiBold.ttf",
+          "size": 78336,
+          "sha256": "c24befca5a0f2ab1d797627457bf978f2f8f90d708fefc65c7a71779cda5f0c4",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansHeadline-SemiBold"
+          ]
+        },
+        {
+          "path": "stacksansheadline/StackSansHeadline-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksansheadline/StackSansHeadline-Bold.ttf",
+          "size": 78120,
+          "sha256": "ba02ccc559a74365371e801ea1a46d0b9488dab7806e4366ad022aeebfb9db57",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansHeadline-Bold"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Stack Sans Notch",
+      "source": "cristianobleve/myfonts",
+      "designer": "Koto, Dylan Young",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "stacksansnotch/OFL.txt",
+        "size": 4490,
+        "sha256": "37c522d5d5a18754b498cc22e112e9dcb983d2c0237bea46f32db5834074418c"
+      },
+      "sample_script": "Latn",
+      "copyright": "Copyright 2025 The Stack Sans Project Authors (https://github.com/DylanYoungKoto/Stack-Sans)",
+      "files": [
+        {
+          "path": "stacksansnotch/StackSansNotch-ExtraLight.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksansnotch/StackSansNotch-ExtraLight.ttf",
+          "size": 78032,
+          "sha256": "3c85063078c6a8a53ac71b4a5c48699d6ff5b5101b1dfcef35947fa3ac5e86fc",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansNotch-ExtraLight"
+          ]
+        },
+        {
+          "path": "stacksansnotch/StackSansNotch-VariableFont_wght.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksansnotch/StackSansNotch-VariableFont_wght.ttf",
+          "size": 125260,
+          "sha256": "29c2a2a8b4de50aa419fec08213e2f64cbfc188e5a68d36cb68c0528c6b1296a",
+          "style": "normal",
+          "weight": 200,
+          "width": 100,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 200,
+              "max": 700
+            }
+          ],
+          "postscript": [
+            "StackSansNotch-ExtraLight",
+            "StackSansNotch-Light",
+            "StackSansNotch-Regular",
+            "StackSansNotch-Medium",
+            "StackSansNotch-SemiBold",
+            "StackSansNotch-Bold"
+          ],
+          "instances": [
+            {
+              "name": "ExtraLight",
+              "coordinates": {
+                "wght": 200
+              }
+            },
+            {
+              "name": "Light",
+              "coordinates": {
+                "wght": 300
+              }
+            },
+            {
+              "name": "Regular",
+              "coordinates": {
+                "wght": 400
+              }
+            },
+            {
+              "name": "Medium",
+              "coordinates": {
+                "wght": 500
+              }
+            },
+            {
+              "name": "SemiBold",
+              "coordinates": {
+                "wght": 600
+              }
+            },
+            {
+              "name": "Bold",
+              "coordinates": {
+                "wght": 700
+              }
+            }
+          ]
+        },
+        {
+          "path": "stacksansnotch/StackSansNotch-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksansnotch/StackSansNotch-Light.ttf",
+          "size": 78156,
+          "sha256": "f6c7378d7b327c459f44238dd155cbed7a442bb2506c366703382f4046afcdb2",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansNotch-Light"
+          ]
+        },
+        {
+          "path": "stacksansnotch/StackSansNotch-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksansnotch/StackSansNotch-Regular.ttf",
+          "size": 78128,
+          "sha256": "f85d10b153997813f4a8c201205fa1b751a2097156b75085246147a644ef4723",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansNotch-Regular"
+          ]
+        },
+        {
+          "path": "stacksansnotch/StackSansNotch-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksansnotch/StackSansNotch-Medium.ttf",
+          "size": 78064,
+          "sha256": "f0210d49d47f05099a7590e22722e233946085d94e18256792ba39a04a3fac28",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansNotch-Medium"
+          ]
+        },
+        {
+          "path": "stacksansnotch/StackSansNotch-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksansnotch/StackSansNotch-SemiBold.ttf",
+          "size": 78120,
+          "sha256": "a5bc47d8695bc06be60099df53dc4a8d3d513ba9db3ab72f4b0afc2b4a91b7c1",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansNotch-SemiBold"
+          ]
+        },
+        {
+          "path": "stacksansnotch/StackSansNotch-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksansnotch/StackSansNotch-Bold.ttf",
+          "size": 77944,
+          "sha256": "e8e209fbc910e943d1f22f2a071c01cdd72cda208ead551524c23267af688438",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansNotch-Bold"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "Stack Sans Text",
+      "source": "cristianobleve/myfonts",
+      "designer": "Koto, Dylan Young",
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "subsets": [
+        "latin"
+      ],
+      "languages": [
+        0,
+        1
+      ],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "stacksanstext/OFL.txt",
+        "size": 4490,
+        "sha256": "37c522d5d5a18754b498cc22e112e9dcb983d2c0237bea46f32db5834074418c"
+      },
+      "sample_script": "Latn",
+      "copyright": "Copyright 2025 The Stack Sans Project Authors (https://github.com/DylanYoungKoto/Stack-Sans)",
+      "files": [
+        {
+          "path": "stacksanstext/StackSansText-ExtraLight.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksanstext/StackSansText-ExtraLight.ttf",
+          "size": 78104,
+          "sha256": "abb6144bc8eccb6ab0a294b7a512f04cafac3f92c43f1380458d08b0f0959dcf",
+          "style": "normal",
+          "weight": 100,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansText-ExtraLight"
+          ]
+        },
+        {
+          "path": "stacksanstext/StackSansText-VariableFont_wght.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksanstext/StackSansText-VariableFont_wght.ttf",
+          "size": 125524,
+          "sha256": "7006ed199a45a2c33f5fea26638047af8cf9f78d8cef2ba01857af677dbd8b82",
+          "style": "normal",
+          "weight": 200,
+          "width": 100,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 200,
+              "max": 700
+            }
+          ],
+          "postscript": [
+            "StackSansText-ExtraLight",
+            "StackSansText-Light",
+            "StackSansText-Regular",
+            "StackSansText-Medium",
+            "StackSansText-SemiBold",
+            "StackSansText-Bold"
+          ],
+          "instances": [
+            {
+              "name": "ExtraLight",
+              "coordinates": {
+                "wght": 200
+              }
+            },
+            {
+              "name": "Light",
+              "coordinates": {
+                "wght": 300
+              }
+            },
+            {
+              "name": "Regular",
+              "coordinates": {
+                "wght": 400
+              }
+            },
+            {
+              "name": "Medium",
+              "coordinates": {
+                "wght": 500
+              }
+            },
+            {
+              "name": "SemiBold",
+              "coordinates": {
+                "wght": 600
+              }
+            },
+            {
+              "name": "Bold",
+              "coordinates": {
+                "wght": 700
+              }
+            }
+          ]
+        },
+        {
+          "path": "stacksanstext/StackSansText-Light.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksanstext/StackSansText-Light.ttf",
+          "size": 78284,
+          "sha256": "a699f4bc51bdddcb3f48c7a40291f6e9b9f39bae24eee83a9c5be97500372d19",
+          "style": "normal",
+          "weight": 300,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansText-Light"
+          ]
+        },
+        {
+          "path": "stacksanstext/StackSansText-Regular.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksanstext/StackSansText-Regular.ttf",
+          "size": 78252,
+          "sha256": "41d0548f8da45fc2e10ee77b53f80113e50ecd25caa96d571a7ccc3fa8779859",
+          "style": "normal",
+          "weight": 400,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansText-Regular"
+          ]
+        },
+        {
+          "path": "stacksanstext/StackSansText-Medium.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksanstext/StackSansText-Medium.ttf",
+          "size": 78196,
+          "sha256": "29fa30404467ba549350f136257ad410c87ece90b7933620e72d5e3e675bb38f",
+          "style": "normal",
+          "weight": 500,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansText-Medium"
+          ]
+        },
+        {
+          "path": "stacksanstext/StackSansText-SemiBold.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksanstext/StackSansText-SemiBold.ttf",
+          "size": 78300,
+          "sha256": "b286af4364f01479ce47c45d59bac42e264a0f784573611a5a37ec6fbe9ecbfe",
+          "style": "normal",
+          "weight": 600,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansText-SemiBold"
+          ]
+        },
+        {
+          "path": "stacksanstext/StackSansText-Bold.ttf",
+          "url": "https://fonts.cristianobleve.com/stacksanstext/StackSansText-Bold.ttf",
+          "size": 78068,
+          "sha256": "4ca8faed9488ce0c126c0fb043501a25635d858e7c8153780f8e07ce67905ced",
+          "style": "normal",
+          "weight": 700,
+          "width": 100,
+          "axes": [],
+          "postscript": [
+            "StackSansText-Bold"
           ]
         }
       ]

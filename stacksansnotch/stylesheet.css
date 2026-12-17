@@ -1,0 +1,90 @@
+@font-face {
+    font-family: 'Stack Sans Notch';
+    src: url('StackSansNotch-ExtraLight.eot');
+    src: url('StackSansNotch-ExtraLight.eot?#iefix') format('embedded-opentype'),
+        url('StackSansNotch-ExtraLight.woff2') format('woff2'),
+        url('StackSansNotch-ExtraLight.woff') format('woff'),
+        url('StackSansNotch-ExtraLight.ttf') format('truetype'),
+        url('StackSansNotch-ExtraLight.svg#StackSansNotch-ExtraLight') format('svg');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Stack Sans Notch';
+    src: url('StackSansNotch-VariableFont_wght.eot');
+    src: url('StackSansNotch-VariableFont_wght.eot?#iefix') format('embedded-opentype'),
+        url('StackSansNotch-VariableFont_wght.woff2') format('woff2'),
+        url('StackSansNotch-VariableFont_wght.woff') format('woff'),
+        url('StackSansNotch-VariableFont_wght.ttf') format('truetype'),
+        url('StackSansNotch-VariableFont_wght.svg#StackSansNotch-VariableFont_wght') format('svg');
+    font-weight: 200 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Stack Sans Notch';
+    src: url('StackSansNotch-Light.eot');
+    src: url('StackSansNotch-Light.eot?#iefix') format('embedded-opentype'),
+        url('StackSansNotch-Light.woff2') format('woff2'),
+        url('StackSansNotch-Light.woff') format('woff'),
+        url('StackSansNotch-Light.ttf') format('truetype'),
+        url('StackSansNotch-Light.svg#StackSansNotch-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Stack Sans Notch';
+    src: url('StackSansNotch-Regular.eot');
+    src: url('StackSansNotch-Regular.eot?#iefix') format('embedded-opentype'),
+        url('StackSansNotch-Regular.woff2') format('woff2'),
+        url('StackSansNotch-Regular.woff') format('woff'),
+        url('StackSansNotch-Regular.ttf') format('truetype'),
+        url('StackSansNotch-Regular.svg#StackSansNotch-Regular') format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Stack Sans Notch';
+    src: url('StackSansNotch-Medium.eot');
+    src: url('StackSansNotch-Medium.eot?#iefix') format('embedded-opentype'),
+        url('StackSansNotch-Medium.woff2') format('woff2'),
+        url('StackSansNotch-Medium.woff') format('woff'),
+        url('StackSansNotch-Medium.ttf') format('truetype'),
+        url('StackSansNotch-Medium.svg#StackSansNotch-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Stack Sans Notch';
+    src: url('StackSansNotch-SemiBold.eot');
+    src: url('StackSansNotch-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('StackSansNotch-SemiBold.woff2') format('woff2'),
+        url('StackSansNotch-SemiBold.woff') format('woff'),
+        url('StackSansNotch-SemiBold.ttf') format('truetype'),
+        url('StackSansNotch-SemiBold.svg#StackSansNotch-SemiBold') format('svg');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Stack Sans Notch';
+    src: url('StackSansNotch-Bold.eot');
+    src: url('StackSansNotch-Bold.eot?#iefix') format('embedded-opentype'),
+        url('StackSansNotch-Bold.woff2') format('woff2'),
+        url('StackSansNotch-Bold.woff') format('woff'),
+        url('StackSansNotch-Bold.ttf') format('truetype'),
+        url('StackSansNotch-Bold.svg#StackSansNotch-Bold') format('svg');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}

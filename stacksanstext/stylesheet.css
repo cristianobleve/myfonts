@@ -1,0 +1,90 @@
+@font-face {
+    font-family: 'Stack Sans Text';
+    src: url('StackSansText-ExtraLight.eot');
+    src: url('StackSansText-ExtraLight.eot?#iefix') format('embedded-opentype'),
+        url('StackSansText-ExtraLight.woff2') format('woff2'),
+        url('StackSansText-ExtraLight.woff') format('woff'),
+        url('StackSansText-ExtraLight.ttf') format('truetype'),
+        url('StackSansText-ExtraLight.svg#StackSansText-ExtraLight') format('svg');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Stack Sans Text';
+    src: url('StackSansText-VariableFont_wght.eot');
+    src: url('StackSansText-VariableFont_wght.eot?#iefix') format('embedded-opentype'),
+        url('StackSansText-VariableFont_wght.woff2') format('woff2'),
+        url('StackSansText-VariableFont_wght.woff') format('woff'),
+        url('StackSansText-VariableFont_wght.ttf') format('truetype'),
+        url('StackSansText-VariableFont_wght.svg#StackSansText-VariableFont_wght') format('svg');
+    font-weight: 200 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Stack Sans Text';
+    src: url('StackSansText-Light.eot');
+    src: url('StackSansText-Light.eot?#iefix') format('embedded-opentype'),
+        url('StackSansText-Light.woff2') format('woff2'),
+        url('StackSansText-Light.woff') format('woff'),
+        url('StackSansText-Light.ttf') format('truetype'),
+        url('StackSansText-Light.svg#StackSansText-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Stack Sans Text';
+    src: url('StackSansText-Regular.eot');
+    src: url('StackSansText-Regular.eot?#iefix') format('embedded-opentype'),
+        url('StackSansText-Regular.woff2') format('woff2'),
+        url('StackSansText-Regular.woff') format('woff'),
+        url('StackSansText-Regular.ttf') format('truetype'),
+        url('StackSansText-Regular.svg#StackSansText-Regular') format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Stack Sans Text';
+    src: url('StackSansText-Medium.eot');
+    src: url('StackSansText-Medium.eot?#iefix') format('embedded-opentype'),
+        url('StackSansText-Medium.woff2') format('woff2'),
+        url('StackSansText-Medium.woff') format('woff'),
+        url('StackSansText-Medium.ttf') format('truetype'),
+        url('StackSansText-Medium.svg#StackSansText-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Stack Sans Text';
+    src: url('StackSansText-SemiBold.eot');
+    src: url('StackSansText-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('StackSansText-SemiBold.woff2') format('woff2'),
+        url('StackSansText-SemiBold.woff') format('woff'),
+        url('StackSansText-SemiBold.ttf') format('truetype'),
+        url('StackSansText-SemiBold.svg#StackSansText-SemiBold') format('svg');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Stack Sans Text';
+    src: url('StackSansText-Bold.eot');
+    src: url('StackSansText-Bold.eot?#iefix') format('embedded-opentype'),
+        url('StackSansText-Bold.woff2') format('woff2'),
+        url('StackSansText-Bold.woff') format('woff'),
+        url('StackSansText-Bold.ttf') format('truetype'),
+        url('StackSansText-Bold.svg#StackSansText-Bold') format('svg');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
