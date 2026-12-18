@@ -1,0 +1,467 @@
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-Thin.eot');
+    src: url('Barlow-Thin.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-Thin.woff2') format('woff2'),
+        url('Barlow-Thin.woff') format('woff'),
+        url('Barlow-Thin.ttf') format('truetype'),
+        url('Barlow-Thin.svg#Barlow-Thin') format('svg');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-ThinItalic.eot');
+    src: url('Barlow-ThinItalic.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-ThinItalic.woff2') format('woff2'),
+        url('Barlow-ThinItalic.woff') format('woff'),
+        url('Barlow-ThinItalic.ttf') format('truetype'),
+        url('Barlow-ThinItalic.svg#Barlow-ThinItalic') format('svg');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-ExtraLight.eot');
+    src: url('Barlow-ExtraLight.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-ExtraLight.woff2') format('woff2'),
+        url('Barlow-ExtraLight.woff') format('woff'),
+        url('Barlow-ExtraLight.ttf') format('truetype'),
+        url('Barlow-ExtraLight.svg#Barlow-ExtraLight') format('svg');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-ExtraLightItalic.eot');
+    src: url('Barlow-ExtraLightItalic.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-ExtraLightItalic.woff2') format('woff2'),
+        url('Barlow-ExtraLightItalic.woff') format('woff'),
+        url('Barlow-ExtraLightItalic.ttf') format('truetype'),
+        url('Barlow-ExtraLightItalic.svg#Barlow-ExtraLightItalic') format('svg');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-Light.eot');
+    src: url('Barlow-Light.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-Light.woff2') format('woff2'),
+        url('Barlow-Light.woff') format('woff'),
+        url('Barlow-Light.ttf') format('truetype'),
+        url('Barlow-Light.svg#Barlow-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-LightItalic.eot');
+    src: url('Barlow-LightItalic.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-LightItalic.woff2') format('woff2'),
+        url('Barlow-LightItalic.woff') format('woff'),
+        url('Barlow-LightItalic.ttf') format('truetype'),
+        url('Barlow-LightItalic.svg#Barlow-LightItalic') format('svg');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-Regular.eot');
+    src: url('Barlow-Regular.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-Regular.woff2') format('woff2'),
+        url('Barlow-Regular.woff') format('woff'),
+        url('Barlow-Regular.ttf') format('truetype'),
+        url('Barlow-Regular.svg#Barlow-Regular') format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-Italic.eot');
+    src: url('Barlow-Italic.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-Italic.woff2') format('woff2'),
+        url('Barlow-Italic.woff') format('woff'),
+        url('Barlow-Italic.ttf') format('truetype'),
+        url('Barlow-Italic.svg#Barlow-Italic') format('svg');
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-Medium.eot');
+    src: url('Barlow-Medium.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-Medium.woff2') format('woff2'),
+        url('Barlow-Medium.woff') format('woff'),
+        url('Barlow-Medium.ttf') format('truetype'),
+        url('Barlow-Medium.svg#Barlow-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-MediumItalic.eot');
+    src: url('Barlow-MediumItalic.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-MediumItalic.woff2') format('woff2'),
+        url('Barlow-MediumItalic.woff') format('woff'),
+        url('Barlow-MediumItalic.ttf') format('truetype'),
+        url('Barlow-MediumItalic.svg#Barlow-MediumItalic') format('svg');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-SemiBold.eot');
+    src: url('Barlow-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-SemiBold.woff2') format('woff2'),
+        url('Barlow-SemiBold.woff') format('woff'),
+        url('Barlow-SemiBold.ttf') format('truetype'),
+        url('Barlow-SemiBold.svg#Barlow-SemiBold') format('svg');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-SemiBoldItalic.eot');
+    src: url('Barlow-SemiBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-SemiBoldItalic.woff2') format('woff2'),
+        url('Barlow-SemiBoldItalic.woff') format('woff'),
+        url('Barlow-SemiBoldItalic.ttf') format('truetype'),
+        url('Barlow-SemiBoldItalic.svg#Barlow-SemiBoldItalic') format('svg');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-Bold.eot');
+    src: url('Barlow-Bold.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-Bold.woff2') format('woff2'),
+        url('Barlow-Bold.woff') format('woff'),
+        url('Barlow-Bold.ttf') format('truetype'),
+        url('Barlow-Bold.svg#Barlow-Bold') format('svg');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-BoldItalic.eot');
+    src: url('Barlow-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-BoldItalic.woff2') format('woff2'),
+        url('Barlow-BoldItalic.woff') format('woff'),
+        url('Barlow-BoldItalic.ttf') format('truetype'),
+        url('Barlow-BoldItalic.svg#Barlow-BoldItalic') format('svg');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-ExtraBold.eot');
+    src: url('Barlow-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-ExtraBold.woff2') format('woff2'),
+        url('Barlow-ExtraBold.woff') format('woff'),
+        url('Barlow-ExtraBold.ttf') format('truetype'),
+        url('Barlow-ExtraBold.svg#Barlow-ExtraBold') format('svg');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-ExtraBoldItalic.eot');
+    src: url('Barlow-ExtraBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-ExtraBoldItalic.woff2') format('woff2'),
+        url('Barlow-ExtraBoldItalic.woff') format('woff'),
+        url('Barlow-ExtraBoldItalic.ttf') format('truetype'),
+        url('Barlow-ExtraBoldItalic.svg#Barlow-ExtraBoldItalic') format('svg');
+    font-weight: 800;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-Black.eot');
+    src: url('Barlow-Black.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-Black.woff2') format('woff2'),
+        url('Barlow-Black.woff') format('woff'),
+        url('Barlow-Black.ttf') format('truetype'),
+        url('Barlow-Black.svg#Barlow-Black') format('svg');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('Barlow-BlackItalic.eot');
+    src: url('Barlow-BlackItalic.eot?#iefix') format('embedded-opentype'),
+        url('Barlow-BlackItalic.woff2') format('woff2'),
+        url('Barlow-BlackItalic.woff') format('woff'),
+        url('Barlow-BlackItalic.ttf') format('truetype'),
+        url('Barlow-BlackItalic.svg#Barlow-BlackItalic') format('svg');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-Thin.eot');
+    src: url('BarlowCondensed-Thin.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-Thin.woff2') format('woff2'),
+        url('BarlowCondensed-Thin.woff') format('woff'),
+        url('BarlowCondensed-Thin.ttf') format('truetype'),
+        url('BarlowCondensed-Thin.svg#BarlowCondensed-Thin') format('svg');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-ThinItalic.eot');
+    src: url('BarlowCondensed-ThinItalic.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-ThinItalic.woff2') format('woff2'),
+        url('BarlowCondensed-ThinItalic.woff') format('woff'),
+        url('BarlowCondensed-ThinItalic.ttf') format('truetype'),
+        url('BarlowCondensed-ThinItalic.svg#BarlowCondensed-ThinItalic') format('svg');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-ExtraLight.eot');
+    src: url('BarlowCondensed-ExtraLight.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-ExtraLight.woff2') format('woff2'),
+        url('BarlowCondensed-ExtraLight.woff') format('woff'),
+        url('BarlowCondensed-ExtraLight.ttf') format('truetype'),
+        url('BarlowCondensed-ExtraLight.svg#BarlowCondensed-ExtraLight') format('svg');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-ExtraLightItalic.eot');
+    src: url('BarlowCondensed-ExtraLightItalic.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-ExtraLightItalic.woff2') format('woff2'),
+        url('BarlowCondensed-ExtraLightItalic.woff') format('woff'),
+        url('BarlowCondensed-ExtraLightItalic.ttf') format('truetype'),
+        url('BarlowCondensed-ExtraLightItalic.svg#BarlowCondensed-ExtraLightItalic') format('svg');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-Light.eot');
+    src: url('BarlowCondensed-Light.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-Light.woff2') format('woff2'),
+        url('BarlowCondensed-Light.woff') format('woff'),
+        url('BarlowCondensed-Light.ttf') format('truetype'),
+        url('BarlowCondensed-Light.svg#BarlowCondensed-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-LightItalic.eot');
+    src: url('BarlowCondensed-LightItalic.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-LightItalic.woff2') format('woff2'),
+        url('BarlowCondensed-LightItalic.woff') format('woff'),
+        url('BarlowCondensed-LightItalic.ttf') format('truetype'),
+        url('BarlowCondensed-LightItalic.svg#BarlowCondensed-LightItalic') format('svg');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-Regular.eot');
+    src: url('BarlowCondensed-Regular.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-Regular.woff2') format('woff2'),
+        url('BarlowCondensed-Regular.woff') format('woff'),
+        url('BarlowCondensed-Regular.ttf') format('truetype'),
+        url('BarlowCondensed-Regular.svg#BarlowCondensed-Regular') format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-Italic.eot');
+    src: url('BarlowCondensed-Italic.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-Italic.woff2') format('woff2'),
+        url('BarlowCondensed-Italic.woff') format('woff'),
+        url('BarlowCondensed-Italic.ttf') format('truetype'),
+        url('BarlowCondensed-Italic.svg#BarlowCondensed-Italic') format('svg');
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-Medium.eot');
+    src: url('BarlowCondensed-Medium.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-Medium.woff2') format('woff2'),
+        url('BarlowCondensed-Medium.woff') format('woff'),
+        url('BarlowCondensed-Medium.ttf') format('truetype'),
+        url('BarlowCondensed-Medium.svg#BarlowCondensed-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-MediumItalic.eot');
+    src: url('BarlowCondensed-MediumItalic.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-MediumItalic.woff2') format('woff2'),
+        url('BarlowCondensed-MediumItalic.woff') format('woff'),
+        url('BarlowCondensed-MediumItalic.ttf') format('truetype'),
+        url('BarlowCondensed-MediumItalic.svg#BarlowCondensed-MediumItalic') format('svg');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-SemiBold.eot');
+    src: url('BarlowCondensed-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-SemiBold.woff2') format('woff2'),
+        url('BarlowCondensed-SemiBold.woff') format('woff'),
+        url('BarlowCondensed-SemiBold.ttf') format('truetype'),
+        url('BarlowCondensed-SemiBold.svg#BarlowCondensed-SemiBold') format('svg');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-SemiBoldItalic.eot');
+    src: url('BarlowCondensed-SemiBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-SemiBoldItalic.woff2') format('woff2'),
+        url('BarlowCondensed-SemiBoldItalic.woff') format('woff'),
+        url('BarlowCondensed-SemiBoldItalic.ttf') format('truetype'),
+        url('BarlowCondensed-SemiBoldItalic.svg#BarlowCondensed-SemiBoldItalic') format('svg');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-Bold.eot');
+    src: url('BarlowCondensed-Bold.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-Bold.woff2') format('woff2'),
+        url('BarlowCondensed-Bold.woff') format('woff'),
+        url('BarlowCondensed-Bold.ttf') format('truetype'),
+        url('BarlowCondensed-Bold.svg#BarlowCondensed-Bold') format('svg');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-BoldItalic.eot');
+    src: url('BarlowCondensed-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-BoldItalic.woff2') format('woff2'),
+        url('BarlowCondensed-BoldItalic.woff') format('woff'),
+        url('BarlowCondensed-BoldItalic.ttf') format('truetype'),
+        url('BarlowCondensed-BoldItalic.svg#BarlowCondensed-BoldItalic') format('svg');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-ExtraBold.eot');
+    src: url('BarlowCondensed-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-ExtraBold.woff2') format('woff2'),
+        url('BarlowCondensed-ExtraBold.woff') format('woff'),
+        url('BarlowCondensed-ExtraBold.ttf') format('truetype'),
+        url('BarlowCondensed-ExtraBold.svg#BarlowCondensed-ExtraBold') format('svg');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-ExtraBoldItalic.eot');
+    src: url('BarlowCondensed-ExtraBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-ExtraBoldItalic.woff2') format('woff2'),
+        url('BarlowCondensed-ExtraBoldItalic.woff') format('woff'),
+        url('BarlowCondensed-ExtraBoldItalic.ttf') format('truetype'),
+        url('BarlowCondensed-ExtraBoldItalic.svg#BarlowCondensed-ExtraBoldItalic') format('svg');
+    font-weight: 800;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-Black.eot');
+    src: url('BarlowCondensed-Black.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-Black.woff2') format('woff2'),
+        url('BarlowCondensed-Black.woff') format('woff'),
+        url('BarlowCondensed-Black.ttf') format('truetype'),
+        url('BarlowCondensed-Black.svg#BarlowCondensed-Black') format('svg');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('BarlowCondensed-BlackItalic.eot');
+    src: url('BarlowCondensed-BlackItalic.eot?#iefix') format('embedded-opentype'),
+        url('BarlowCondensed-BlackItalic.woff2') format('woff2'),
+        url('BarlowCondensed-BlackItalic.woff') format('woff'),
+        url('BarlowCondensed-BlackItalic.ttf') format('truetype'),
+        url('BarlowCondensed-BlackItalic.svg#BarlowCondensed-BlackItalic') format('svg');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
